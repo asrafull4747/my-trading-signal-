@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-28 21:27:00+00:00"
+      "last_time": "2026-11-28 21:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,23 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-28 21:27:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 59461.5,
-      "sl": 59161.2,
-      "entry_time": "2026-11-28 15:45:00+00:00",
-      "message_ids": {
-        "6338570227": 18091,
-        "7100834953": 18092
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-11-28 21:27:00+00:00"
+      "last_time": "2026-11-28 21:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,27 +53,39 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-28 21:27:00+00:00"
+      "last_time": "2026-11-28 21:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "BUY",
-      "entry": 59308.3,
-      "sl": 59136.73170621647,
-      "entry_time": "2026-11-28 19:21:00+00:00",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "entry": 59161.8,
+      "sl": 59291.8,
+      "entry_time": "2026-11-28 21:30:00+00:00",
       "message_ids": {
-        "6338570227": 18103,
-        "7100834953": 18104
+        "6338570227": 18115,
+        "7100834953": 18116
       },
       "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-11-28 21:27:00+00:00"
+      "mgmt": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "entry": 59161.8,
+      "sl": 59260.8,
+      "entry_time": "2026-11-28 21:30:00+00:00",
+      "message_ids": {
+        "6338570227": 18117,
+        "7100834953": 18118
+      },
+      "fixed_target": false,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-11-27 21:45:00+00:00",
-  "BTCUSDT_rf_scalper": "2026-11-28 19:06:00+00:00",
+  "BTCUSDT_rf_scalper": "2026-11-28 21:30:00+00:00",
   "XAU/USD_consol": "2026-11-27 03:00:00+00:00",
   "BTCUSDT_consol": "2026-11-28 16:03:00+00:00",
   "last_daily_report": "2026-11-28",
@@ -55555,18 +55551,48 @@
       "balance_after": -254.2433,
       "entry_time": "2026-11-28 19:39:00+00:00",
       "resolved_time": "2026-11-28 20:09:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 59461.5,
+      "exit": 59161.2,
+      "r": -1.0,
+      "pips": -300.3,
+      "pnl_usd": -3.003,
+      "balance_after": 130.1629,
+      "entry_time": "2026-11-28 15:45:00+00:00",
+      "resolved_time": "2026-11-28 21:30:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 59308.3,
+      "exit": 59136.73170621647,
+      "r": -1.0,
+      "pips": -171.57,
+      "pnl_usd": -1.7157,
+      "balance_after": 68.1343,
+      "entry_time": "2026-11-28 19:21:00+00:00",
+      "resolved_time": "2026-11-28 21:30:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-27 11:51:00+00:00",
   "BTCUSDT_po3": "2026-11-28 19:21:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 133.16589000000008,
+    "Range Filter + Scalper Pro": 130.16289000000003,
     "Consolidation Breakout": 124.81926999999959,
-    "AMD Po3": 69.8499491448728,
+    "AMD Po3": 68.1342662070375,
     "Order Block": -130.46567999999317,
     "Range Filter Flip": -254.24333000001343
   },
-  "BTCUSDT_order_block": "2026-11-28 14:21:00+00:00",
+  "BTCUSDT_order_block": "2026-11-28 21:30:00+00:00",
   "BTCUSDT_rf_flip": "2026-11-28 17:45:00+00:00",
   "XAU/USD_rf_flip": "2026-11-28 19:39:00+00:00",
   "XAU/USD_order_block": "2026-11-27 15:21:00+00:00"
