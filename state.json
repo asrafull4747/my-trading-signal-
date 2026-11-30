@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "SELL",
-      "entry": 58670.8,
-      "sl": 59511.3,
-      "entry_time": "2026-11-30 14:51:00+00:00",
-      "message_ids": {
-        "6338570227": 18757,
-        "7100834953": 18758
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-11-30 21:03:00+00:00"
-    },
-    {
       "symbol": "XAU/USD",
       "strategy_label": "AMD Po3",
       "action": "SELL",
@@ -37,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-11-30 21:03:00+00:00"
+      "last_time": "2026-11-30 21:06:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -52,7 +36,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-11-30 21:03:00+00:00"
+      "last_time": "2026-11-30 21:06:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -68,7 +52,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-30 21:03:00+00:00"
+      "last_time": "2026-11-30 21:06:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -84,7 +68,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-11-30 21:03:00+00:00"
+      "last_time": "2026-11-30 21:06:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -99,8 +83,8 @@
       },
       "fixed_target": false,
       "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-11-30 21:03:00+00:00"
+      "stage": 2,
+      "last_time": "2026-11-30 21:06:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-11-30 15:39:00+00:00",
@@ -57985,6 +57969,21 @@
       "balance_after": -116.6935,
       "entry_time": "2026-11-30 20:51:00+00:00",
       "resolved_time": "2026-11-30 20:57:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 58670.8,
+      "exit": 58670.8,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 66.9615,
+      "entry_time": "2026-11-30 14:51:00+00:00",
+      "resolved_time": "2026-11-30 21:06:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-30 18:03:00+00:00",
