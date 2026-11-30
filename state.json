@@ -21,22 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-11-30 22:12:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "SELL",
-      "entry": 58225.3,
-      "sl": 59378.8,
-      "entry_time": "2026-11-30 18:57:00+00:00",
-      "message_ids": {
-        "7100834953": 18826
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-11-30 22:12:00+00:00"
+      "last_time": "2026-11-30 22:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -52,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-30 22:12:00+00:00"
+      "last_time": "2026-11-30 22:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -68,7 +53,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-11-30 22:12:00+00:00"
+      "last_time": "2026-11-30 22:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -84,7 +69,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-11-30 22:12:00+00:00"
+      "last_time": "2026-11-30 22:15:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-11-30 15:39:00+00:00",
@@ -58014,12 +57999,27 @@
       "balance_after": 99.7041,
       "entry_time": "2026-11-30 21:30:00+00:00",
       "resolved_time": "2026-11-30 21:57:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 58225.3,
+      "exit": 59378.8,
+      "r": -1.0,
+      "pips": -1153.5,
+      "pnl_usd": -11.535,
+      "balance_after": 55.4265,
+      "entry_time": "2026-11-30 18:57:00+00:00",
+      "resolved_time": "2026-11-30 22:15:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-30 18:03:00+00:00",
   "BTCUSDT_po3": "2026-11-30 19:09:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 66.96146999999978,
+    "Range Filter + Scalper Pro": 55.42646999999978,
     "Consolidation Breakout": 99.70407999999871,
     "AMD Po3": 79.79859827843647,
     "Order Block": -116.69351249999275,
