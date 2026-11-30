@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-11-30 20:48:00+00:00"
+      "last_time": "2026-11-30 20:51:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-11-30 20:48:00+00:00"
+      "last_time": "2026-11-30 20:51:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -52,23 +52,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-11-30 20:48:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Consolidation Breakout",
-      "action": "SELL",
-      "entry": 3631.63025,
-      "sl": 3637.1572,
-      "entry_time": "2026-11-30 19:09:00+00:00",
-      "message_ids": {
-        "6338570227": 18833,
-        "7100834953": 18834
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-11-30 20:48:00+00:00"
+      "last_time": "2026-11-30 20:51:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -84,7 +68,21 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-30 20:48:00+00:00"
+      "last_time": "2026-11-30 20:51:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "entry": 3633.73655,
+      "sl": 3628.18373,
+      "entry_time": "2026-11-30 20:51:00+00:00",
+      "message_ids": {
+        "6338570227": 18865,
+        "7100834953": 18866
+      },
+      "fixed_target": false,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-11-30 15:39:00+00:00",
@@ -57939,6 +57937,21 @@
       "balance_after": 66.9615,
       "entry_time": "2026-11-30 20:27:00+00:00",
       "resolved_time": "2026-11-30 20:36:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Consolidation Breakout",
+      "action": "SELL",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3631.63025,
+      "exit": 3631.63025,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 93.5561,
+      "entry_time": "2026-11-30 19:09:00+00:00",
+      "resolved_time": "2026-11-30 20:51:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-30 18:03:00+00:00",
@@ -57953,5 +57966,5 @@
   "BTCUSDT_order_block": "2026-11-30 18:27:00+00:00",
   "BTCUSDT_rf_flip": "2026-11-30 20:36:00+00:00",
   "XAU/USD_rf_flip": "2026-11-30 17:54:00+00:00",
-  "XAU/USD_order_block": "2026-11-30 16:21:00+00:00"
+  "XAU/USD_order_block": "2026-11-30 20:51:00+00:00"
 }
