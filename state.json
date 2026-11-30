@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 3683.41506,
-      "sl": 3700.96225,
-      "entry_time": "2026-11-30 01:27:00+00:00",
-      "message_ids": {
-        "6338570227": 18515,
-        "7100834953": 18516
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-11-30 02:51:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
       "strategy_label": "Consolidation Breakout",
       "action": "SELL",
       "entry": 3666.14505,
@@ -37,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-11-30 02:51:00+00:00"
+      "last_time": "2026-11-30 02:54:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-11-30 02:51:00+00:00"
+      "last_time": "2026-11-30 02:54:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-11-30 02:51:00+00:00"
+      "last_time": "2026-11-30 02:54:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -85,7 +69,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-11-30 02:51:00+00:00"
+      "last_time": "2026-11-30 02:54:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -101,7 +85,21 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-11-30 02:51:00+00:00"
+      "last_time": "2026-11-30 02:54:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "entry": 3670.42818,
+      "sl": 3659.38449,
+      "entry_time": "2026-11-30 02:54:00+00:00",
+      "message_ids": {
+        "6338570227": 18543,
+        "7100834953": 18544
+      },
+      "fixed_target": false,
+      "mgmt": "reverse"
     }
   ],
   "XAU/USD_rf_scalper": "2026-11-30 02:33:00+00:00",
@@ -56966,6 +56964,21 @@
       "balance_after": -220.34,
       "entry_time": "2026-11-30 02:03:00+00:00",
       "resolved_time": "2026-11-30 02:30:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 3683.41506,
+      "exit": 3670.42818,
+      "r": 0.7401,
+      "pips": 129.87,
+      "pnl_usd": 12.9869,
+      "balance_after": -207.3531,
+      "entry_time": "2026-11-30 01:27:00+00:00",
+      "resolved_time": "2026-11-30 02:54:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-27 11:51:00+00:00",
@@ -56975,10 +56988,10 @@
     "Consolidation Breakout": 120.86949999999895,
     "AMD Po3": 76.64969424594456,
     "Order Block": -124.2612549999933,
-    "Range Filter Flip": -220.34001000001228
+    "Range Filter Flip": -207.35313000001236
   },
   "BTCUSDT_order_block": "2026-11-30 02:36:00+00:00",
   "BTCUSDT_rf_flip": "2026-11-30 02:30:00+00:00",
-  "XAU/USD_rf_flip": "2026-11-30 01:27:00+00:00",
+  "XAU/USD_rf_flip": "2026-11-30 02:54:00+00:00",
   "XAU/USD_order_block": "2026-11-29 23:24:00+00:00"
 }
