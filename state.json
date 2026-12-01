@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-01 11:48:00+00:00"
+      "last_time": "2026-12-01 11:54:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-01 11:48:00+00:00"
+      "last_time": "2026-12-01 11:54:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,39 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-01 11:48:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 3659.94627,
-      "sl": 3651.89646,
-      "entry_time": "2026-12-01 11:09:00+00:00",
-      "message_ids": {
-        "6338570227": 19077,
-        "7100834953": 19078
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-01 11:48:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Consolidation Breakout",
-      "action": "BUY",
-      "entry": 3659.94627,
-      "sl": 3651.89646,
-      "entry_time": "2026-12-01 11:09:00+00:00",
-      "message_ids": {
-        "6338570227": 19079,
-        "7100834953": 19080
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-01 11:48:00+00:00"
+      "last_time": "2026-12-01 11:54:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-01 11:09:00+00:00",
@@ -58660,6 +58628,36 @@
       "balance_after": -118.5053,
       "entry_time": "2026-12-01 11:39:00+00:00",
       "resolved_time": "2026-12-01 11:45:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3659.94627,
+      "exit": 3659.94627,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 57.4915,
+      "entry_time": "2026-12-01 11:09:00+00:00",
+      "resolved_time": "2026-12-01 11:51:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Consolidation Breakout",
+      "action": "BUY",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3659.94627,
+      "exit": 3659.94627,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 96.3052,
+      "entry_time": "2026-12-01 11:09:00+00:00",
+      "resolved_time": "2026-12-01 11:51:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-01 09:57:00+00:00",
