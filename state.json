@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-01 05:12:00+00:00"
+      "last_time": "2026-12-01 05:15:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-01 05:12:00+00:00"
+      "last_time": "2026-12-01 05:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-01 05:12:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 60526.1,
-      "sl": 60621.56253434252,
-      "entry_time": "2026-12-01 04:30:00+00:00",
-      "message_ids": {
-        "6338570227": 18987,
-        "7100834953": 18988
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-01 05:12:00+00:00"
+      "last_time": "2026-12-01 05:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -84,8 +68,8 @@
       },
       "fixed_target": true,
       "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-01 05:12:00+00:00"
+      "stage": 1,
+      "last_time": "2026-12-01 05:15:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -101,11 +85,25 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-01 05:12:00+00:00"
+      "last_time": "2026-12-01 05:15:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "entry": 60535.2,
+      "sl": 60348.6,
+      "entry_time": "2026-12-01 05:15:00+00:00",
+      "message_ids": {
+        "6338570227": 19001,
+        "7100834953": 19002
+      },
+      "fixed_target": true,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-01 02:36:00+00:00",
-  "BTCUSDT_rf_scalper": "2026-12-01 01:27:00+00:00",
+  "BTCUSDT_rf_scalper": "2026-12-01 05:15:00+00:00",
   "XAU/USD_consol": "2026-12-01 00:36:00+00:00",
   "BTCUSDT_consol": "2026-12-01 04:51:00+00:00",
   "last_daily_report": "2026-12-01",
@@ -58361,6 +58359,21 @@
       "balance_after": -255.0406,
       "entry_time": "2026-12-01 04:18:00+00:00",
       "resolved_time": "2026-12-01 04:57:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 60526.1,
+      "exit": 60526.1,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 99.7029,
+      "entry_time": "2026-12-01 04:30:00+00:00",
+      "resolved_time": "2026-12-01 05:15:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-30 23:36:00+00:00",
