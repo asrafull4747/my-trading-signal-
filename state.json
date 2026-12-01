@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 3636.77833,
-      "sl": 3645.910145083464,
-      "entry_time": "2026-11-30 18:03:00+00:00",
-      "message_ids": {
-        "6338570227": 18816,
-        "7100834953": 18817
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-01 00:00:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "BUY",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-01 00:00:00+00:00"
+      "last_time": "2026-12-01 00:03:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -52,8 +36,8 @@
       },
       "fixed_target": false,
       "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-01 00:00:00+00:00"
+      "stage": 1,
+      "last_time": "2026-12-01 00:03:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-11-30 15:39:00+00:00",
@@ -58088,6 +58072,21 @@
       "balance_after": 73.6111,
       "entry_time": "2026-11-30 23:36:00+00:00",
       "resolved_time": "2026-11-30 23:51:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 3636.77833,
+      "exit": 3618.514699833072,
+      "r": 2.0,
+      "pips": 182.64,
+      "pnl_usd": 18.2636,
+      "balance_after": 91.8747,
+      "entry_time": "2026-11-30 18:03:00+00:00",
+      "resolved_time": "2026-12-01 00:03:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-11-30 23:36:00+00:00",
@@ -58095,7 +58094,7 @@
   "balances": {
     "Range Filter + Scalper Pro": 55.42646999999978,
     "Consolidation Breakout": 99.70407999999871,
-    "AMD Po3": 73.61109746378115,
+    "AMD Po3": 91.87472763070927,
     "Order Block": -114.22419249999244,
     "Range Filter Flip": -239.8102700000114
   },
