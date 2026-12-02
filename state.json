@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-02 05:39:00+00:00"
+      "last_time": "2026-12-02 05:42:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,23 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-02 05:39:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3584.00852,
-      "sl": 3576.34384,
-      "entry_time": "2026-12-02 03:48:00+00:00",
-      "message_ids": {
-        "6338570227": 19319,
-        "7100834953": 19320
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-02 05:39:00+00:00"
+      "last_time": "2026-12-02 05:42:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-02 05:39:00+00:00"
+      "last_time": "2026-12-02 05:42:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -83,7 +67,9 @@
         "7100834953": 19356
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-02 05:42:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-02 05:15:00+00:00",
@@ -59513,6 +59499,21 @@
       "balance_after": -337.8596,
       "entry_time": "2026-12-02 03:48:00+00:00",
       "resolved_time": "2026-12-02 05:39:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "ema",
+      "entry": 3584.00852,
+      "exit": 3602.18018,
+      "r": 2.0927,
+      "pips": 160.4,
+      "pnl_usd": 16.0399,
+      "balance_after": -85.4471,
+      "entry_time": "2026-12-02 03:48:00+00:00",
+      "resolved_time": "2026-12-02 05:42:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-01 23:36:00+00:00",
@@ -59521,7 +59522,7 @@
     "Range Filter + Scalper Pro": 121.39514999999912,
     "Consolidation Breakout": 93.51771999999855,
     "AMD Po3": 75.5949561601282,
-    "Order Block": -101.48706999999318,
+    "Order Block": -85.4471349999934,
     "Range Filter Flip": -337.8596300000112
   },
   "BTCUSDT_order_block": "2026-12-02 04:03:00+00:00",
