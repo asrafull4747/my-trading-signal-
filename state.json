@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-02 11:21:00+00:00"
+      "last_time": "2026-12-02 11:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-02 11:21:00+00:00"
+      "last_time": "2026-12-02 11:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-02 11:21:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 59672.4,
-      "sl": 59789.28802685575,
-      "entry_time": "2026-12-02 11:03:00+00:00",
-      "message_ids": {
-        "6338570227": 19425,
-        "7100834953": 19426
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-02 11:21:00+00:00"
+      "last_time": "2026-12-02 11:24:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-02 10:24:00+00:00",
@@ -59724,6 +59708,21 @@
       "balance_after": 116.7891,
       "entry_time": "2026-12-02 09:24:00+00:00",
       "resolved_time": "2026-12-02 11:21:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 59672.4,
+      "exit": 59789.28802685575,
+      "r": -1.0,
+      "pips": -116.89,
+      "pnl_usd": -1.1689,
+      "balance_after": 68.4151,
+      "entry_time": "2026-12-02 11:03:00+00:00",
+      "resolved_time": "2026-12-02 11:24:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-02 09:09:00+00:00",
@@ -59731,7 +59730,7 @@
   "balances": {
     "Range Filter + Scalper Pro": 116.78914999999914,
     "Consolidation Breakout": 92.67371999999854,
-    "AMD Po3": 69.58399281826203,
+    "AMD Po3": 68.41511254970456,
     "Order Block": -81.9293849999935,
     "Range Filter Flip": -335.07721000001135
   },
