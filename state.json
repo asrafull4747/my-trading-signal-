@@ -21,23 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-02 23:18:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "SELL",
-      "entry": 59069.9,
-      "sl": 59220.4,
-      "entry_time": "2026-12-02 23:00:00+00:00",
-      "message_ids": {
-        "6338570227": 19604,
-        "7100834953": 19605
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-02 23:18:00+00:00"
+      "last_time": "2026-12-02 23:21:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-02 23:18:00+00:00"
+      "last_time": "2026-12-02 23:21:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -67,7 +51,9 @@
         "7100834953": 19615
       },
       "fixed_target": false,
-      "mgmt": null
+      "mgmt": null,
+      "stage": 1,
+      "last_time": "2026-12-02 23:21:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-02 20:33:00+00:00",
@@ -60337,12 +60323,27 @@
       "balance_after": 66.3062,
       "entry_time": "2026-12-02 23:03:00+00:00",
       "resolved_time": "2026-12-02 23:18:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 59069.9,
+      "exit": 58768.9,
+      "r": 2.0,
+      "pips": 301.0,
+      "pnl_usd": 3.01,
+      "balance_after": 70.8632,
+      "entry_time": "2026-12-02 23:00:00+00:00",
+      "resolved_time": "2026-12-02 23:21:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-02 16:48:00+00:00",
   "BTCUSDT_po3": "2026-12-02 23:03:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 67.85318999999883,
+    "Range Filter + Scalper Pro": 70.86318999999884,
     "Consolidation Breakout": 91.88671999999849,
     "AMD Po3": 66.30620240458698,
     "Order Block": -84.45640499999338,
