@@ -21,23 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-02 00:09:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Order Block",
-      "action": "SELL",
-      "entry": 60514.3,
-      "sl": 60630.0,
-      "entry_time": "2026-12-01 20:00:00+00:00",
-      "message_ids": {
-        "6338570227": 19201,
-        "7100834953": 19202
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-02 00:09:00+00:00"
+      "last_time": "2026-12-02 00:12:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-02 00:09:00+00:00"
+      "last_time": "2026-12-02 00:12:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-02 00:09:00+00:00"
+      "last_time": "2026-12-02 00:12:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -85,7 +69,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-02 00:09:00+00:00"
+      "last_time": "2026-12-02 00:12:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -101,7 +85,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-02 00:09:00+00:00"
+      "last_time": "2026-12-02 00:12:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-01 17:57:00+00:00",
@@ -59201,6 +59185,21 @@
       "balance_after": -104.4786,
       "entry_time": "2026-12-01 23:48:00+00:00",
       "resolved_time": "2026-12-02 00:00:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "ema",
+      "entry": 60514.3,
+      "exit": 59752.9,
+      "r": 3.1452,
+      "pips": 363.9,
+      "pnl_usd": 3.639,
+      "balance_after": -100.8396,
+      "entry_time": "2026-12-01 20:00:00+00:00",
+      "resolved_time": "2026-12-02 00:12:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-01 23:36:00+00:00",
@@ -59209,7 +59208,7 @@
     "Range Filter + Scalper Pro": 126.64014999999912,
     "Consolidation Breakout": 95.09271999999855,
     "AMD Po3": 75.5949561601282,
-    "Order Block": -104.4785699999933,
+    "Order Block": -100.83956999999333,
     "Range Filter Flip": -332.14269000001104
   },
   "BTCUSDT_order_block": "2026-12-01 22:36:00+00:00",
