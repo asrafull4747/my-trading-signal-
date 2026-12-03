@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 59314.0,
-      "sl": 59557.2,
-      "entry_time": "2026-12-03 02:21:00+00:00",
-      "message_ids": {
-        "6338570227": 19676,
-        "7100834953": 19677
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-03 06:15:00+00:00"
-    },
-    {
       "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-03 06:15:00+00:00"
+      "last_time": "2026-12-03 06:18:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-03 06:15:00+00:00"
+      "last_time": "2026-12-03 06:18:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-03 04:45:00+00:00",
@@ -60683,6 +60667,21 @@
       "balance_after": -102.8938,
       "entry_time": "2026-12-03 01:54:00+00:00",
       "resolved_time": "2026-12-03 05:30:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 59314.0,
+      "exit": 56631.1,
+      "r": 11.0317,
+      "pips": 2682.9,
+      "pnl_usd": 26.829,
+      "balance_after": -317.8983,
+      "entry_time": "2026-12-03 02:21:00+00:00",
+      "resolved_time": "2026-12-03 06:18:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-02 16:48:00+00:00",
@@ -60692,7 +60691,7 @@
     "Consolidation Breakout": 82.04842999999835,
     "AMD Po3": 65.43942427586572,
     "Order Block": -102.89379499999347,
-    "Range Filter Flip": -344.7272500000125
+    "Range Filter Flip": -317.89825000001247
   },
   "BTCUSDT_order_block": "2026-12-03 05:39:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-03 02:21:00+00:00",
