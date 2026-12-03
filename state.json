@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3664.63643,
-      "sl": 3647.23904,
-      "entry_time": "2026-12-03 01:54:00+00:00",
-      "message_ids": {
-        "6338570227": 19666,
-        "7100834953": 19667
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-03 05:27:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-03 05:27:00+00:00"
+      "last_time": "2026-12-03 05:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-03 05:27:00+00:00"
+      "last_time": "2026-12-03 05:30:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-03 04:45:00+00:00",
@@ -60668,6 +60652,21 @@
       "balance_after": 70.7512,
       "entry_time": "2026-12-03 04:45:00+00:00",
       "resolved_time": "2026-12-03 05:21:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3664.63643,
+      "exit": 3647.23904,
+      "r": -1.0,
+      "pips": -173.97,
+      "pnl_usd": -17.3974,
+      "balance_after": -102.8938,
+      "entry_time": "2026-12-03 01:54:00+00:00",
+      "resolved_time": "2026-12-03 05:30:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-02 16:48:00+00:00",
@@ -60676,7 +60675,7 @@
     "Range Filter + Scalper Pro": 70.75121999999863,
     "Consolidation Breakout": 82.04842999999835,
     "AMD Po3": 65.43942427586572,
-    "Order Block": -85.49640499999339,
+    "Order Block": -102.89379499999347,
     "Range Filter Flip": -344.7272500000125
   },
   "BTCUSDT_order_block": "2026-12-03 02:00:00+00:00",
