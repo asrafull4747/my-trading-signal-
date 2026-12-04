@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3650.09709,
-      "sl": 3640.86507,
-      "entry_time": "2026-12-04 11:09:00+00:00",
-      "message_ids": {
-        "6338570227": 20167,
-        "7100834953": 20168
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-04 13:00:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Order Block",
       "action": "BUY",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-04 13:00:00+00:00"
+      "last_time": "2026-12-04 13:03:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-04 13:00:00+00:00"
+      "last_time": "2026-12-04 13:03:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-04 09:21:00+00:00",
@@ -62318,6 +62302,21 @@
       "balance_after": 97.8175,
       "entry_time": "2026-12-04 11:24:00+00:00",
       "resolved_time": "2026-12-04 12:21:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3650.09709,
+      "exit": 3640.86507,
+      "r": -1.0,
+      "pips": -92.32,
+      "pnl_usd": -9.232,
+      "balance_after": -360.3338,
+      "entry_time": "2026-12-04 11:09:00+00:00",
+      "resolved_time": "2026-12-04 13:03:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-04 10:24:00+00:00",
@@ -62327,7 +62326,7 @@
     "Consolidation Breakout": 112.69544999999799,
     "AMD Po3": 46.21517382202962,
     "Order Block": -117.5098324999926,
-    "Range Filter Flip": -351.10181000001234
+    "Range Filter Flip": -360.3338300000127
   },
   "BTCUSDT_order_block": "2026-12-04 12:12:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-04 12:18:00+00:00",
