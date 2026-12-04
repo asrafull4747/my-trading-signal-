@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-04 06:33:00+00:00"
+      "last_time": "2026-12-04 06:36:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,23 +37,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-04 06:33:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "BUY",
-      "entry": 51629.9,
-      "sl": 51231.84750118693,
-      "entry_time": "2026-12-04 05:18:00+00:00",
-      "message_ids": {
-        "6338570227": 20089,
-        "7100834953": 20090
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-04 06:33:00+00:00"
+      "last_time": "2026-12-04 06:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -68,8 +52,8 @@
       },
       "fixed_target": false,
       "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-04 06:33:00+00:00"
+      "stage": 1,
+      "last_time": "2026-12-04 06:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -83,7 +67,9 @@
         "7100834953": 20108
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-04 06:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-04 03:57:00+00:00",
@@ -61973,6 +61959,21 @@
       "balance_after": 114.3371,
       "entry_time": "2026-12-04 05:06:00+00:00",
       "resolved_time": "2026-12-04 06:33:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 51629.9,
+      "exit": 52426.00499762614,
+      "r": 2.0,
+      "pips": 796.1,
+      "pnl_usd": 7.961,
+      "balance_after": 57.1181,
+      "entry_time": "2026-12-04 05:18:00+00:00",
+      "resolved_time": "2026-12-04 06:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-03 23:06:00+00:00",
@@ -61980,7 +61981,7 @@
   "balances": {
     "Range Filter + Scalper Pro": 114.3371099999977,
     "Consolidation Breakout": 110.01644999999797,
-    "AMD Po3": 49.157032189610824,
+    "AMD Po3": 57.118082165872245,
     "Order Block": -146.1416399999925,
     "Range Filter Flip": -317.7457600000119
   },
