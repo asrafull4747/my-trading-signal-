@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-04 13:33:00+00:00"
+      "last_time": "2026-12-04 13:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-04 13:33:00+00:00"
+      "last_time": "2026-12-04 13:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,21 +53,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-04 13:33:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 3692.21963,
-      "sl": 3692.4064,
-      "entry_time": "2026-12-04 13:33:00+00:00",
-      "message_ids": {
-        "6338570227": 20227,
-        "7100834953": 20228
-      },
-      "fixed_target": false,
-      "mgmt": "reverse"
+      "last_time": "2026-12-04 13:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-04 09:21:00+00:00",
@@ -62377,6 +62363,21 @@
       "balance_after": -360.5826,
       "entry_time": "2026-12-04 13:30:00+00:00",
       "resolved_time": "2026-12-04 13:33:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3692.21963,
+      "exit": 3692.4064,
+      "r": -1.0,
+      "pips": -1.87,
+      "pnl_usd": -0.1868,
+      "balance_after": -360.7693,
+      "entry_time": "2026-12-04 13:33:00+00:00",
+      "resolved_time": "2026-12-04 13:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-04 10:24:00+00:00",
@@ -62386,7 +62387,7 @@
     "Consolidation Breakout": 112.69544999999799,
     "AMD Po3": 46.21517382202962,
     "Order Block": -117.5098324999926,
-    "Range Filter Flip": -360.5825600000125
+    "Range Filter Flip": -360.7693300000123
   },
   "BTCUSDT_order_block": "2026-12-04 13:27:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-04 12:18:00+00:00",
