@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-05 00:57:00+00:00"
+      "last_time": "2026-12-05 01:00:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-05 00:57:00+00:00"
+      "last_time": "2026-12-05 01:00:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-05 00:57:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Consolidation Breakout",
-      "action": "SELL",
-      "entry": 44920.5,
-      "sl": 45480.3,
-      "entry_time": "2026-12-05 00:30:00+00:00",
-      "message_ids": {
-        "6338570227": 20395,
-        "7100834953": 20396
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-05 00:57:00+00:00"
+      "last_time": "2026-12-05 01:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -85,7 +69,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-05 00:57:00+00:00"
+      "last_time": "2026-12-05 01:00:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-04 20:57:00+00:00",
@@ -62920,13 +62904,28 @@
       "balance_after": -399.3241,
       "entry_time": "2026-12-05 00:15:00+00:00",
       "resolved_time": "2026-12-05 00:51:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Consolidation Breakout",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 44920.5,
+      "exit": 43800.899999999994,
+      "r": 2.0,
+      "pips": 1119.6,
+      "pnl_usd": 11.196,
+      "balance_after": 119.3004,
+      "entry_time": "2026-12-05 00:30:00+00:00",
+      "resolved_time": "2026-12-05 01:00:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-04 18:51:00+00:00",
   "BTCUSDT_po3": "2026-12-04 22:06:00+00:00",
   "balances": {
     "Range Filter + Scalper Pro": 123.86151999999751,
-    "Consolidation Breakout": 108.1044099999979,
+    "Consolidation Breakout": 119.30040999999795,
     "AMD Po3": 43.91458793433524,
     "Order Block": -40.81383499999242,
     "Range Filter Flip": -399.32414000001336
