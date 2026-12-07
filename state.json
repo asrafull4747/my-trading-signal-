@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-07 09:42:00+00:00"
+      "last_time": "2026-12-07 09:45:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 09:42:00+00:00"
+      "last_time": "2026-12-07 09:45:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 09:42:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "AMD Po3",
-      "action": "BUY",
-      "entry": 3786.47622,
-      "sl": 3781.407845386219,
-      "entry_time": "2026-12-07 09:42:00+00:00",
-      "message_ids": {
-        "6338570227": 21007,
-        "7100834953": 21008
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-07 09:42:00+00:00"
+      "last_time": "2026-12-07 09:45:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-07 04:24:00+00:00",
@@ -64929,6 +64913,21 @@
       "balance_after": -394.6686,
       "entry_time": "2026-12-07 06:09:00+00:00",
       "resolved_time": "2026-12-07 09:39:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "AMD Po3",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3786.47622,
+      "exit": 3781.407845386219,
+      "r": -1.0,
+      "pips": -50.68,
+      "pnl_usd": -5.0684,
+      "balance_after": -1.7798,
+      "entry_time": "2026-12-07 09:42:00+00:00",
+      "resolved_time": "2026-12-07 09:45:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-07 09:42:00+00:00",
@@ -64936,7 +64935,7 @@
   "balances": {
     "Range Filter + Scalper Pro": 63.30763999999777,
     "Consolidation Breakout": 116.30640999999817,
-    "AMD Po3": 3.2886071466977826,
+    "AMD Po3": -1.779767467083306,
     "Order Block": -59.6513724999932,
     "Range Filter Flip": -394.668640000015
   },
