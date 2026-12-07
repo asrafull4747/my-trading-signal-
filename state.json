@@ -21,39 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 22:57:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3771.61303,
-      "sl": 3766.33223,
-      "entry_time": "2026-12-07 20:00:00+00:00",
-      "message_ids": {
-        "6338570227": 21152,
-        "7100834953": 21153
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-07 22:57:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "BUY",
-      "entry": 47580.1,
-      "sl": 47242.858735081536,
-      "entry_time": "2026-12-07 21:24:00+00:00",
-      "message_ids": {
-        "6338570227": 21178,
-        "7100834953": 21179
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-07 22:57:00+00:00"
+      "last_time": "2026-12-07 23:00:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -69,23 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-07 22:57:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 47870.0,
-      "sl": 47617.7,
-      "entry_time": "2026-12-07 22:39:00+00:00",
-      "message_ids": {
-        "6338570227": 21190,
-        "7100834953": 21191
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-07 22:57:00+00:00"
+      "last_time": "2026-12-07 23:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -101,7 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 22:57:00+00:00"
+      "last_time": "2026-12-07 23:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -117,7 +69,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-07 22:57:00+00:00"
+      "last_time": "2026-12-07 23:00:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-07 21:54:00+00:00",
@@ -65502,15 +65454,60 @@
       "balance_after": -389.4872,
       "entry_time": "2026-12-07 18:51:00+00:00",
       "resolved_time": "2026-12-07 22:39:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "BUY",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 47580.1,
+      "exit": 47580.1,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 26.5602,
+      "entry_time": "2026-12-07 21:24:00+00:00",
+      "resolved_time": "2026-12-07 23:00:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 47870.0,
+      "exit": 47617.7,
+      "r": -1.0,
+      "pips": -252.3,
+      "pnl_usd": -2.523,
+      "balance_after": 52.4029,
+      "entry_time": "2026-12-07 22:39:00+00:00",
+      "resolved_time": "2026-12-07 23:00:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "ema",
+      "entry": 3771.61303,
+      "exit": 3778.68576,
+      "r": 1.8348,
+      "pips": 96.89,
+      "pnl_usd": 9.6894,
+      "balance_after": -45.7872,
+      "entry_time": "2026-12-07 20:00:00+00:00",
+      "resolved_time": "2026-12-07 23:00:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-07 13:36:00+00:00",
   "BTCUSDT_po3": "2026-12-07 22:54:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 54.925859999997456,
+    "Range Filter + Scalper Pro": 52.402859999997425,
     "Consolidation Breakout": 129.13440999999818,
     "AMD Po3": 26.560243056387502,
-    "Order Block": -55.47658249999323,
+    "Order Block": -45.78719999999326,
     "Range Filter Flip": -389.4871700000159
   },
   "BTCUSDT_order_block": "2026-12-07 21:18:00+00:00",
