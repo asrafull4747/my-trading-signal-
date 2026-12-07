@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-07 05:06:00+00:00"
+      "last_time": "2026-12-07 05:09:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 05:06:00+00:00"
+      "last_time": "2026-12-07 05:09:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-07 05:06:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 47476.4,
-      "sl": 47658.933071770116,
-      "entry_time": "2026-12-07 04:45:00+00:00",
-      "message_ids": {
-        "6338570227": 20957,
-        "7100834953": 20958
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-07 05:06:00+00:00"
+      "last_time": "2026-12-07 05:09:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-07 04:24:00+00:00",
@@ -64779,6 +64763,21 @@
       "balance_after": -74.4942,
       "entry_time": "2026-12-07 04:30:00+00:00",
       "resolved_time": "2026-12-07 04:51:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 47476.4,
+      "exit": 47658.933071770116,
+      "r": -1.0,
+      "pips": -182.53,
+      "pnl_usd": -1.8253,
+      "balance_after": 3.2886,
+      "entry_time": "2026-12-07 04:45:00+00:00",
+      "resolved_time": "2026-12-07 05:09:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-04 18:51:00+00:00",
@@ -64786,7 +64785,7 @@
   "balances": {
     "Range Filter + Scalper Pro": 55.735639999997865,
     "Consolidation Breakout": 118.75540999999818,
-    "AMD Po3": 5.1139378643989275,
+    "AMD Po3": 3.2886071466977826,
     "Order Block": -74.49424499999297,
     "Range Filter Flip": -410.8885700000147
   },
