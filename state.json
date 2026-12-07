@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 09:30:00+00:00"
+      "last_time": "2026-12-07 09:33:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-07 09:30:00+00:00"
+      "last_time": "2026-12-07 09:33:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-07 09:30:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Consolidation Breakout",
-      "action": "BUY",
-      "entry": 48550.6,
-      "sl": 48305.7,
-      "entry_time": "2026-12-07 08:54:00+00:00",
-      "message_ids": {
-        "6338570227": 20993,
-        "7100834953": 20994
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-07 09:30:00+00:00"
+      "last_time": "2026-12-07 09:33:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-07 04:24:00+00:00",
@@ -64884,13 +64868,28 @@
       "balance_after": -59.6514,
       "entry_time": "2026-12-07 08:00:00+00:00",
       "resolved_time": "2026-12-07 09:30:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Consolidation Breakout",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 48550.6,
+      "exit": 48305.7,
+      "r": -1.0,
+      "pips": -244.9,
+      "pnl_usd": -2.449,
+      "balance_after": 116.3064,
+      "entry_time": "2026-12-07 08:54:00+00:00",
+      "resolved_time": "2026-12-07 09:33:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-04 18:51:00+00:00",
   "BTCUSDT_po3": "2026-12-07 04:45:00+00:00",
   "balances": {
     "Range Filter + Scalper Pro": 63.30763999999777,
-    "Consolidation Breakout": 118.75540999999818,
+    "Consolidation Breakout": 116.30640999999817,
     "AMD Po3": 3.2886071466977826,
     "Order Block": -59.6513724999932,
     "Range Filter Flip": -409.10457000001475
