@@ -21,23 +21,21 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-08 01:42:00+00:00"
+      "last_time": "2026-12-08 01:45:00+00:00"
     },
     {
       "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3784.36649,
-      "sl": 3761.09523,
-      "entry_time": "2026-12-08 01:33:00+00:00",
+      "action": "SELL",
+      "entry": 3772.74386,
+      "sl": 3789.88858,
+      "entry_time": "2026-12-08 01:45:00+00:00",
       "message_ids": {
-        "6338570227": 21246,
-        "7100834953": 21247
+        "6338570227": 21250,
+        "7100834953": 21251
       },
       "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-08 01:42:00+00:00"
+      "mgmt": "reverse"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-08 00:30:00+00:00",
@@ -65617,6 +65615,21 @@
       "balance_after": -420.8836,
       "entry_time": "2026-12-08 01:27:00+00:00",
       "resolved_time": "2026-12-08 01:33:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "reverse",
+      "entry": 3784.36649,
+      "exit": 3772.74386,
+      "r": -0.4994,
+      "pips": -116.23,
+      "pnl_usd": -11.6226,
+      "balance_after": -432.5062,
+      "entry_time": "2026-12-08 01:33:00+00:00",
+      "resolved_time": "2026-12-08 01:45:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-07 13:36:00+00:00",
@@ -65626,10 +65639,10 @@
     "Consolidation Breakout": 129.13440999999818,
     "AMD Po3": 22.875414788953734,
     "Order Block": -45.78719999999326,
-    "Range Filter Flip": -420.88361000001515
+    "Range Filter Flip": -432.506240000015
   },
   "BTCUSDT_order_block": "2026-12-07 21:18:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-07 23:45:00+00:00",
-  "XAU/USD_rf_flip": "2026-12-08 01:33:00+00:00",
+  "XAU/USD_rf_flip": "2026-12-08 01:45:00+00:00",
   "XAU/USD_order_block": "2026-12-07 23:03:00+00:00"
 }
