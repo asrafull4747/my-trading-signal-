@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3798.602,
-      "sl": 3775.2415,
-      "entry_time": "2026-12-09 16:00:00+00:00",
-      "message_ids": {
-        "6338570227": 21817,
-        "7100834953": 21818
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-09 18:09:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
       "strategy_label": "Range Filter + Scalper Pro",
       "action": "SELL",
       "entry": 3781.69674,
@@ -37,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-09 18:09:00+00:00"
+      "last_time": "2026-12-09 18:12:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-09 18:09:00+00:00"
+      "last_time": "2026-12-09 18:12:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-09 17:09:00+00:00",
@@ -67598,6 +67582,21 @@
       "balance_after": -513.6825,
       "entry_time": "2026-12-09 17:30:00+00:00",
       "resolved_time": "2026-12-09 17:54:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3798.602,
+      "exit": 3775.2415,
+      "r": -1.0,
+      "pips": -233.6,
+      "pnl_usd": -23.3605,
+      "balance_after": -537.043,
+      "entry_time": "2026-12-09 16:00:00+00:00",
+      "resolved_time": "2026-12-09 18:12:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-09 10:09:00+00:00",
@@ -67607,7 +67606,7 @@
     "Consolidation Breakout": 127.13985999999835,
     "AMD Po3": 38.99479363747407,
     "Order Block": -36.164774999992986,
-    "Range Filter Flip": -513.6824600000125
+    "Range Filter Flip": -537.0429600000123
   },
   "BTCUSDT_order_block": "2026-12-09 17:09:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-09 17:54:00+00:00",
