@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 47558.7,
-      "sl": 47825.16775194495,
-      "entry_time": "2026-12-09 02:06:00+00:00",
-      "message_ids": {
-        "6338570227": 21621,
-        "7100834953": 21622
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-09 02:33:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
       "entry": 47432.9,
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-09 02:33:00+00:00"
+      "last_time": "2026-12-09 02:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -52,8 +36,8 @@
       },
       "fixed_target": false,
       "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-09 02:33:00+00:00"
+      "stage": 2,
+      "last_time": "2026-12-09 02:36:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -69,7 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-09 02:33:00+00:00"
+      "last_time": "2026-12-09 02:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-08 23:54:00+00:00",
@@ -66909,6 +66893,21 @@
       "balance_after": -525.4852,
       "entry_time": "2026-12-09 00:39:00+00:00",
       "resolved_time": "2026-12-09 02:12:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 47558.7,
+      "exit": 47025.76449611009,
+      "r": 2.0,
+      "pips": 532.94,
+      "pnl_usd": 5.3294,
+      "balance_after": 41.7189,
+      "entry_time": "2026-12-09 02:06:00+00:00",
+      "resolved_time": "2026-12-09 02:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-08 23:00:00+00:00",
@@ -66916,7 +66915,7 @@
   "balances": {
     "Range Filter + Scalper Pro": -2.817220000002889,
     "Consolidation Breakout": 122.67585999999841,
-    "AMD Po3": 36.38954231535552,
+    "AMD Po3": 41.71889735425461,
     "Order Block": -42.72010499999323,
     "Range Filter Flip": -525.4852000000136
   },
