@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3766.51568,
-      "sl": 3720.33084,
-      "entry_time": "2026-12-09 20:27:00+00:00",
-      "message_ids": {
-        "6338570227": 21888,
-        "7100834953": 21889
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-09 21:12:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "BUY",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-09 21:12:00+00:00"
+      "last_time": "2026-12-09 21:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-09 21:12:00+00:00"
+      "last_time": "2026-12-09 21:15:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-09 17:09:00+00:00",
@@ -67778,6 +67762,21 @@
       "balance_after": -592.0092,
       "entry_time": "2026-12-09 20:12:00+00:00",
       "resolved_time": "2026-12-09 20:39:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 3766.51568,
+      "exit": 3831.88894,
+      "r": 1.4155,
+      "pips": 653.73,
+      "pnl_usd": 65.3733,
+      "balance_after": -526.636,
+      "entry_time": "2026-12-09 20:27:00+00:00",
+      "resolved_time": "2026-12-09 21:15:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-09 10:09:00+00:00",
@@ -67787,7 +67786,7 @@
     "Consolidation Breakout": 127.13985999999835,
     "AMD Po3": 37.74748910243077,
     "Order Block": -70.63637499999284,
-    "Range Filter Flip": -592.0092400000119
+    "Range Filter Flip": -526.6359800000121
   },
   "BTCUSDT_order_block": "2026-12-09 19:21:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-09 20:39:00+00:00",
