@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-10 05:21:00+00:00"
+      "last_time": "2026-12-10 05:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-10 05:21:00+00:00"
+      "last_time": "2026-12-10 05:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -85,11 +85,39 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-10 05:21:00+00:00"
+      "last_time": "2026-12-10 05:24:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "entry": 48638.4,
+      "sl": 49016.2,
+      "entry_time": "2026-12-10 05:24:00+00:00",
+      "message_ids": {
+        "6338570227": 22006,
+        "7100834953": 22007
+      },
+      "fixed_target": true,
+      "mgmt": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "entry": 48638.4,
+      "sl": 48770.3,
+      "entry_time": "2026-12-10 05:24:00+00:00",
+      "message_ids": {
+        "6338570227": 22008,
+        "7100834953": 22009
+      },
+      "fixed_target": false,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-10 04:45:00+00:00",
-  "BTCUSDT_rf_scalper": "2026-12-10 01:27:00+00:00",
+  "BTCUSDT_rf_scalper": "2026-12-10 05:24:00+00:00",
   "XAU/USD_consol": "2026-12-10 01:00:00+00:00",
   "BTCUSDT_consol": "2026-12-09 22:06:00+00:00",
   "last_daily_report": "2026-12-10",
@@ -68121,7 +68149,7 @@
     "Order Block": -68.47928499999227,
     "Range Filter Flip": -502.04759000001206
   },
-  "BTCUSDT_order_block": "2026-12-10 01:33:00+00:00",
+  "BTCUSDT_order_block": "2026-12-10 05:24:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-10 05:09:00+00:00",
   "XAU/USD_rf_flip": "2026-12-10 02:51:00+00:00",
   "XAU/USD_order_block": "2026-12-10 04:00:00+00:00"
