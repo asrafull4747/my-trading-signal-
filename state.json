@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 49835.5,
-      "sl": 49212.9,
-      "entry_time": "2026-12-09 20:39:00+00:00",
-      "message_ids": {
-        "6338570227": 21892,
-        "7100834953": 21893
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-10 00:15:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
       "strategy_label": "Range Filter + Scalper Pro",
       "action": "BUY",
       "entry": 50130.2,
@@ -37,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-10 00:15:00+00:00"
+      "last_time": "2026-12-10 00:18:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-10 00:15:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 50372.4,
-      "sl": 49376.5,
-      "entry_time": "2026-12-09 22:45:00+00:00",
-      "message_ids": {
-        "6338570227": 21906,
-        "7100834953": 21907
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-10 00:15:00+00:00"
+      "last_time": "2026-12-10 00:18:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -85,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-10 00:15:00+00:00"
+      "last_time": "2026-12-10 00:18:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -101,7 +69,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-10 00:15:00+00:00"
+      "last_time": "2026-12-10 00:18:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -117,7 +85,21 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-10 00:15:00+00:00"
+      "last_time": "2026-12-10 00:18:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "entry": 50102.7,
+      "sl": 50629.7,
+      "entry_time": "2026-12-10 00:18:00+00:00",
+      "message_ids": {
+        "6338570227": 21938,
+        "7100834953": 21939
+      },
+      "fixed_target": false,
+      "mgmt": "reverse"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-09 17:09:00+00:00",
@@ -67932,6 +67914,36 @@
       "balance_after": -77.4135,
       "entry_time": "2026-12-09 23:45:00+00:00",
       "resolved_time": "2026-12-09 23:51:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 49835.5,
+      "exit": 50102.7,
+      "r": 0.4292,
+      "pips": 267.2,
+      "pnl_usd": 2.672,
+      "balance_after": -542.132,
+      "entry_time": "2026-12-09 20:39:00+00:00",
+      "resolved_time": "2026-12-10 00:18:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "reverse",
+      "entry": 50372.4,
+      "exit": 50102.7,
+      "r": -0.2708,
+      "pips": -269.7,
+      "pnl_usd": -2.697,
+      "balance_after": -544.829,
+      "entry_time": "2026-12-09 22:45:00+00:00",
+      "resolved_time": "2026-12-10 00:18:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-09 10:09:00+00:00",
@@ -67941,10 +67953,10 @@
     "Consolidation Breakout": 130.1968599999985,
     "AMD Po3": 34.22007753674712,
     "Order Block": -77.41349499999258,
-    "Range Filter Flip": -544.8040200000121
+    "Range Filter Flip": -544.8290200000121
   },
   "BTCUSDT_order_block": "2026-12-10 00:00:00+00:00",
-  "BTCUSDT_rf_flip": "2026-12-09 22:45:00+00:00",
+  "BTCUSDT_rf_flip": "2026-12-10 00:18:00+00:00",
   "XAU/USD_rf_flip": "2026-12-10 00:00:00+00:00",
   "XAU/USD_order_block": "2026-12-09 23:45:00+00:00"
 }
