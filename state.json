@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 3733.31413,
-      "sl": 3719.38654,
-      "entry_time": "2026-12-11 11:03:00+00:00",
-      "message_ids": {
-        "6338570227": 22409,
-        "7100834953": 22410
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-11 12:51:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-11 12:51:00+00:00"
+      "last_time": "2026-12-11 12:54:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -52,7 +36,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-11 12:51:00+00:00"
+      "last_time": "2026-12-11 12:54:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-11 11:03:00+00:00",
@@ -69487,12 +69471,27 @@
       "balance_after": -40.958,
       "entry_time": "2026-12-11 06:42:00+00:00",
       "resolved_time": "2026-12-11 12:42:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3733.31413,
+      "exit": 3719.38654,
+      "r": -1.0,
+      "pips": -139.28,
+      "pnl_usd": -13.9276,
+      "balance_after": 57.1089,
+      "entry_time": "2026-12-11 11:03:00+00:00",
+      "resolved_time": "2026-12-11 12:54:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-11 11:09:00+00:00",
   "BTCUSDT_po3": "2026-12-11 12:36:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 71.0365399999979,
+    "Range Filter + Scalper Pro": 57.10894999999766,
     "Consolidation Breakout": 168.15207999999862,
     "AMD Po3": 56.95572636410681,
     "Order Block": -10.477047499992567,
