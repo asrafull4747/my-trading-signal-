@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +53,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -69,7 +69,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -85,7 +85,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -101,7 +101,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -117,7 +117,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -133,7 +133,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -149,7 +149,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -165,7 +165,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -181,7 +181,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
+      "last_time": "2026-12-12 16:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -197,21 +197,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-12 16:27:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 48234.0,
-      "sl": 48161.9,
-      "entry_time": "2026-12-12 16:27:00+00:00",
-      "message_ids": {
-        "6338570227": 22731,
-        "7100834953": 22732
-      },
-      "fixed_target": false,
-      "mgmt": null
+      "last_time": "2026-12-12 16:30:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-12 13:51:00+00:00",
@@ -70516,6 +70502,21 @@
       "balance_after": -71.2637,
       "entry_time": "2026-12-12 14:57:00+00:00",
       "resolved_time": "2026-12-12 15:18:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 48234.0,
+      "exit": 48161.9,
+      "r": -1.0,
+      "pips": -72.1,
+      "pnl_usd": -0.721,
+      "balance_after": -24.493,
+      "entry_time": "2026-12-12 16:27:00+00:00",
+      "resolved_time": "2026-12-12 16:30:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-11 18:18:00+00:00",
@@ -70524,7 +70525,7 @@
     "Range Filter + Scalper Pro": 46.68285999999719,
     "Consolidation Breakout": 155.95307999999855,
     "AMD Po3": 49.71822757714409,
-    "Order Block": -23.77204749999257,
+    "Order Block": -24.493047499992556,
     "Range Filter Flip": -71.26367000001194
   },
   "BTCUSDT_order_block": "2026-12-12 16:27:00+00:00",
