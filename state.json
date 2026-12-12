@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +53,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -69,7 +69,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -85,7 +85,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -101,7 +101,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -117,7 +117,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -133,23 +133,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-12 20:36:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 47824.6,
-      "sl": 47721.0,
-      "entry_time": "2026-12-12 20:18:00+00:00",
-      "message_ids": {
-        "6338570227": 22760,
-        "7100834953": 22761
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -165,7 +149,21 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-12 20:36:00+00:00"
+      "last_time": "2026-12-12 20:39:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "entry": 47711.5,
+      "sl": 47803.0,
+      "entry_time": "2026-12-12 20:39:00+00:00",
+      "message_ids": {
+        "6338570227": 22768,
+        "7100834953": 22769
+      },
+      "fixed_target": false,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-12 13:51:00+00:00",
@@ -70605,18 +70603,33 @@
       "balance_after": 48.9103,
       "entry_time": "2026-12-12 19:57:00+00:00",
       "resolved_time": "2026-12-12 20:21:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 47824.6,
+      "exit": 47721.0,
+      "r": -1.0,
+      "pips": -103.6,
+      "pnl_usd": -1.036,
+      "balance_after": 43.1749,
+      "entry_time": "2026-12-12 20:18:00+00:00",
+      "resolved_time": "2026-12-12 20:39:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-11 18:18:00+00:00",
   "BTCUSDT_po3": "2026-12-12 19:57:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 44.21085999999715,
+    "Range Filter + Scalper Pro": 43.17485999999716,
     "Consolidation Breakout": 155.95307999999855,
     "AMD Po3": 48.910285593562975,
     "Order Block": -18.373797499992616,
     "Range Filter Flip": -70.11167000001197
   },
-  "BTCUSDT_order_block": "2026-12-12 18:09:00+00:00",
+  "BTCUSDT_order_block": "2026-12-12 20:39:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-12 20:18:00+00:00",
   "XAU/USD_rf_flip": "2026-12-11 15:30:00+00:00",
   "XAU/USD_order_block": "2026-12-12 13:51:00+00:00"
