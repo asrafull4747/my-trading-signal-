@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-13 23:36:00+00:00"
+      "last_time": "2026-12-13 23:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-13 23:36:00+00:00"
+      "last_time": "2026-12-13 23:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-13 23:36:00+00:00"
+      "last_time": "2026-12-13 23:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,23 +69,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-13 23:36:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3736.34124,
-      "sl": 3728.14376,
-      "entry_time": "2026-12-13 23:33:00+00:00",
-      "message_ids": {
-        "6338570227": 23073,
-        "7100834953": 23074
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-13 23:36:00+00:00"
+      "last_time": "2026-12-13 23:39:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-13 21:36:00+00:00",
@@ -71560,6 +71544,21 @@
       "balance_after": -46.9041,
       "entry_time": "2026-12-13 23:18:00+00:00",
       "resolved_time": "2026-12-13 23:30:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 3736.34124,
+      "exit": 3736.35905,
+      "r": 0.0022,
+      "pips": 0.18,
+      "pnl_usd": 0.0178,
+      "balance_after": -46.8863,
+      "entry_time": "2026-12-13 23:33:00+00:00",
+      "resolved_time": "2026-12-13 23:39:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-11 18:18:00+00:00",
@@ -71569,7 +71568,7 @@
     "Consolidation Breakout": 154.69512999999915,
     "AMD Po3": 46.79470849026259,
     "Order Block": -27.8486874999925,
-    "Range Filter Flip": -46.904110000011066
+    "Range Filter Flip": -46.88630000001124
   },
   "BTCUSDT_order_block": "2026-12-13 21:45:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-13 23:09:00+00:00",
