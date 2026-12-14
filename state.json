@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-14 12:33:00+00:00"
+      "last_time": "2026-12-14 12:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-14 12:33:00+00:00"
+      "last_time": "2026-12-14 12:36:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-14 12:33:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 3693.51413,
-      "sl": 3686.50004,
-      "entry_time": "2026-12-14 12:09:00+00:00",
-      "message_ids": {
-        "6338570227": 23283,
-        "7100834953": 23284
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-14 12:33:00+00:00"
+      "last_time": "2026-12-14 12:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-14 12:09:00+00:00",
@@ -72279,12 +72263,27 @@
       "balance_after": 29.1718,
       "entry_time": "2026-12-14 11:42:00+00:00",
       "resolved_time": "2026-12-14 11:54:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 3693.51413,
+      "exit": 3707.5423100000003,
+      "r": 2.0,
+      "pips": 140.28,
+      "pnl_usd": 14.0282,
+      "balance_after": 43.2,
+      "entry_time": "2026-12-14 12:09:00+00:00",
+      "resolved_time": "2026-12-14 12:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-14 09:36:00+00:00",
   "BTCUSDT_po3": "2026-12-14 09:36:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": 29.171809999997127,
+    "Range Filter + Scalper Pro": 43.19998999999737,
     "Consolidation Breakout": 157.95512999999914,
     "AMD Po3": 52.389915924221526,
     "Order Block": -30.08416249999265,
