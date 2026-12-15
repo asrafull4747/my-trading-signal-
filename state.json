@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 3704.6767,
-      "sl": 3691.94418,
-      "entry_time": "2026-12-15 17:03:00+00:00",
-      "message_ids": {
-        "6338570227": 23711,
-        "7100834953": 23712
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-15 20:54:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
       "entry": 3711.30443,
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-15 20:54:00+00:00"
+      "last_time": "2026-12-15 20:57:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-15 20:54:00+00:00"
+      "last_time": "2026-12-15 20:57:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-15 20:54:00+00:00"
+      "last_time": "2026-12-15 20:57:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-15 17:03:00+00:00",
@@ -73839,6 +73823,21 @@
       "balance_after": -135.5985,
       "entry_time": "2026-12-15 19:21:00+00:00",
       "resolved_time": "2026-12-15 20:09:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3704.6767,
+      "exit": 3704.6767,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": -11.5359,
+      "entry_time": "2026-12-15 17:03:00+00:00",
+      "resolved_time": "2026-12-15 20:57:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-15 11:00:00+00:00",
