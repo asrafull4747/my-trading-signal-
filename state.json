@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "last_time": "2026-12-15 11:00:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "last_time": "2026-12-15 11:00:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "last_time": "2026-12-15 11:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +69,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "last_time": "2026-12-15 11:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -84,8 +84,8 @@
       },
       "fixed_target": false,
       "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "stage": 2,
+      "last_time": "2026-12-15 11:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -101,7 +101,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "last_time": "2026-12-15 11:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -117,13 +117,69 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-15 10:57:00+00:00"
+      "last_time": "2026-12-15 11:00:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "entry": 45441.8,
+      "sl": 44610.4,
+      "entry_time": "2026-12-15 11:00:00+00:00",
+      "message_ids": {
+        "6338570227": 23600,
+        "7100834953": 23601
+      },
+      "fixed_target": true,
+      "mgmt": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Consolidation Breakout",
+      "action": "BUY",
+      "entry": 45441.8,
+      "sl": 45265.1,
+      "entry_time": "2026-12-15 11:00:00+00:00",
+      "message_ids": {
+        "6338570227": 23602,
+        "7100834953": 23603
+      },
+      "fixed_target": true,
+      "mgmt": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "entry": 45441.8,
+      "sl": 45267.0,
+      "entry_time": "2026-12-15 11:00:00+00:00",
+      "message_ids": {
+        "6338570227": 23604,
+        "7100834953": 23605
+      },
+      "fixed_target": false,
+      "mgmt": null
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "AMD Po3",
+      "action": "BUY",
+      "entry": 3701.27645,
+      "sl": 3698.0236530417606,
+      "entry_time": "2026-12-15 11:00:00+00:00",
+      "message_ids": {
+        "6338570227": 23606,
+        "7100834953": 23607
+      },
+      "fixed_target": true,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-15 09:21:00+00:00",
-  "BTCUSDT_rf_scalper": "2026-12-15 09:30:00+00:00",
+  "BTCUSDT_rf_scalper": "2026-12-15 11:00:00+00:00",
   "XAU/USD_consol": "2026-12-14 22:42:00+00:00",
-  "BTCUSDT_consol": "2026-12-15 08:39:00+00:00",
+  "BTCUSDT_consol": "2026-12-15 11:00:00+00:00",
   "last_daily_report": "2026-12-15",
   "last_weekly_report": "2026-W50",
   "last_monthly_report": "2026-11",
@@ -73289,7 +73345,7 @@
       "resolved_time": "2026-12-15 10:48:00+00:00"
     }
   ],
-  "XAU/USD_po3": "2026-12-15 08:12:00+00:00",
+  "XAU/USD_po3": "2026-12-15 11:00:00+00:00",
   "BTCUSDT_po3": "2026-12-15 10:00:00+00:00",
   "balances": {
     "Range Filter + Scalper Pro": 25.22656999999731,
@@ -73298,7 +73354,7 @@
     "Order Block": -53.906932499991676,
     "Range Filter Flip": -101.36799000001278
   },
-  "BTCUSDT_order_block": "2026-12-15 10:03:00+00:00",
+  "BTCUSDT_order_block": "2026-12-15 11:00:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-15 08:39:00+00:00",
   "XAU/USD_rf_flip": "2026-12-15 07:12:00+00:00",
   "XAU/USD_order_block": "2026-12-15 10:36:00+00:00"
