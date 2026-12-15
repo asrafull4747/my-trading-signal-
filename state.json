@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-15 19:54:00+00:00"
+      "last_time": "2026-12-15 19:57:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-15 19:54:00+00:00"
+      "last_time": "2026-12-15 19:57:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-15 19:54:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3716.651,
-      "sl": 3712.64154,
-      "entry_time": "2026-12-15 19:39:00+00:00",
-      "message_ids": {
-        "6338570227": 23752,
-        "7100834953": 23753
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-15 19:54:00+00:00"
+      "last_time": "2026-12-15 19:57:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-15 17:03:00+00:00",
@@ -73809,6 +73793,21 @@
       "balance_after": -132.2815,
       "entry_time": "2026-12-15 18:39:00+00:00",
       "resolved_time": "2026-12-15 19:21:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3716.651,
+      "exit": 3712.64154,
+      "r": -1.0,
+      "pips": -40.09,
+      "pnl_usd": -4.0095,
+      "balance_after": -53.1563,
+      "entry_time": "2026-12-15 19:39:00+00:00",
+      "resolved_time": "2026-12-15 19:57:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-15 11:00:00+00:00",
@@ -73817,7 +73816,7 @@
     "Range Filter + Scalper Pro": -11.53589000000281,
     "Consolidation Breakout": 158.40960999999896,
     "AMD Po3": 48.27355291876339,
-    "Order Block": -49.14685249999166,
+    "Order Block": -53.15631249999142,
     "Range Filter Flip": -132.2815200000118
   },
   "BTCUSDT_order_block": "2026-12-15 15:03:00+00:00",
