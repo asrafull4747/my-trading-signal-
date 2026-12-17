@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-17 05:36:00+00:00"
+      "last_time": "2026-12-17 05:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-17 05:36:00+00:00"
+      "last_time": "2026-12-17 05:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-17 05:36:00+00:00"
+      "last_time": "2026-12-17 05:39:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,11 +69,39 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-17 05:36:00+00:00"
+      "last_time": "2026-12-17 05:39:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "entry": 45115.0,
+      "sl": 44929.9,
+      "entry_time": "2026-12-17 05:39:00+00:00",
+      "message_ids": {
+        "6338570227": 24203,
+        "7100834953": 24204
+      },
+      "fixed_target": true,
+      "mgmt": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "entry": 45115.0,
+      "sl": 44987.8,
+      "entry_time": "2026-12-17 05:39:00+00:00",
+      "message_ids": {
+        "6338570227": 24205,
+        "7100834953": 24206
+      },
+      "fixed_target": false,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-17 05:18:00+00:00",
-  "BTCUSDT_rf_scalper": "2026-12-17 01:36:00+00:00",
+  "BTCUSDT_rf_scalper": "2026-12-17 05:39:00+00:00",
   "XAU/USD_consol": "2026-12-16 19:39:00+00:00",
   "BTCUSDT_consol": "2026-12-17 04:39:00+00:00",
   "last_daily_report": "2026-12-17",
@@ -75215,7 +75243,7 @@
     "Order Block": -60.15330999999163,
     "Range Filter Flip": -100.21650000001053
   },
-  "BTCUSDT_order_block": "2026-12-17 01:42:00+00:00",
+  "BTCUSDT_order_block": "2026-12-17 05:39:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-17 03:39:00+00:00",
   "XAU/USD_rf_flip": "2026-12-17 01:21:00+00:00",
   "XAU/USD_order_block": "2026-12-17 02:12:00+00:00"
