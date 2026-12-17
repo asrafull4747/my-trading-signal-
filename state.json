@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-17 03:06:00+00:00"
+      "last_time": "2026-12-17 03:09:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-17 03:06:00+00:00"
+      "last_time": "2026-12-17 03:09:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-17 03:06:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "BUY",
-      "entry": 44699.8,
-      "sl": 44600.376785884335,
-      "entry_time": "2026-12-17 02:54:00+00:00",
-      "message_ids": {
-        "6338570227": 24187,
-        "7100834953": 24188
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-17 03:06:00+00:00"
+      "last_time": "2026-12-17 03:09:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-17 02:00:00+00:00",
@@ -75159,6 +75143,21 @@
       "balance_after": -60.1533,
       "entry_time": "2026-12-17 00:27:00+00:00",
       "resolved_time": "2026-12-17 02:48:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 44699.8,
+      "exit": 44898.64642823134,
+      "r": 2.0,
+      "pips": 198.85,
+      "pnl_usd": 1.9885,
+      "balance_after": 95.6952,
+      "entry_time": "2026-12-17 02:54:00+00:00",
+      "resolved_time": "2026-12-17 03:09:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-17 00:39:00+00:00",
@@ -75166,7 +75165,7 @@
   "balances": {
     "Range Filter + Scalper Pro": -13.54859000000367,
     "Consolidation Breakout": 160.79665999999992,
-    "AMD Po3": 93.70669290508155,
+    "AMD Po3": 95.69515718739491,
     "Order Block": -60.15330999999163,
     "Range Filter Flip": -100.21650000001053
   },
