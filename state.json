@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-18 16:21:00+00:00"
+      "last_time": "2026-12-18 16:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-18 16:21:00+00:00"
+      "last_time": "2026-12-18 16:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-18 16:21:00+00:00"
+      "last_time": "2026-12-18 16:24:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -67,7 +67,9 @@
         "7100834953": 24720
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-18 16:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -81,11 +83,27 @@
         "7100834953": 24722
       },
       "fixed_target": false,
+      "mgmt": null,
+      "stage": 0,
+      "last_time": "2026-12-18 16:24:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "entry": 45535.7,
+      "sl": 45000.0,
+      "entry_time": "2026-12-18 16:24:00+00:00",
+      "message_ids": {
+        "6338570227": 24723,
+        "7100834953": 24724
+      },
+      "fixed_target": true,
       "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-18 16:15:00+00:00",
-  "BTCUSDT_rf_scalper": "2026-12-18 12:12:00+00:00",
+  "BTCUSDT_rf_scalper": "2026-12-18 16:24:00+00:00",
   "XAU/USD_consol": "2026-12-17 21:30:00+00:00",
   "BTCUSDT_consol": "2026-12-17 22:57:00+00:00",
   "last_daily_report": "2026-12-18",
