@@ -21,23 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-20 23:12:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3654.91839,
-      "sl": 3653.71043,
-      "entry_time": "2026-12-20 22:42:00+00:00",
-      "message_ids": {
-        "6338570227": 25239,
-        "7100834953": 25240
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-20 23:12:00+00:00"
+      "last_time": "2026-12-20 23:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-20 23:12:00+00:00"
+      "last_time": "2026-12-20 23:15:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -69,7 +53,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-20 23:12:00+00:00"
+      "last_time": "2026-12-20 23:15:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-20 22:27:00+00:00",
@@ -78549,6 +78533,21 @@
       "balance_after": -55.4556,
       "entry_time": "2026-12-20 21:36:00+00:00",
       "resolved_time": "2026-12-20 23:09:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 3654.91839,
+      "exit": 3667.93121,
+      "r": 10.7726,
+      "pips": 130.13,
+      "pnl_usd": 13.0128,
+      "balance_after": -78.7327,
+      "entry_time": "2026-12-20 22:42:00+00:00",
+      "resolved_time": "2026-12-20 23:15:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-18 19:30:00+00:00",
@@ -78558,7 +78557,7 @@
     "Consolidation Breakout": 171.11368999999996,
     "AMD Po3": 102.28473409586607,
     "Order Block": -55.455647499991855,
-    "Range Filter Flip": -91.74547000001087
+    "Range Filter Flip": -78.7326500000105
   },
   "BTCUSDT_order_block": "2026-12-20 21:36:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-20 23:00:00+00:00",
