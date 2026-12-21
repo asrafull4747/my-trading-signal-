@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-21 04:30:00+00:00"
+      "last_time": "2026-12-21 04:33:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,23 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-21 04:30:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "SELL",
-      "entry": 3652.84309,
-      "sl": 3660.46645,
-      "entry_time": "2026-12-21 04:21:00+00:00",
-      "message_ids": {
-        "6338570227": 25431,
-        "7100834953": 25432
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-21 04:30:00+00:00"
+      "last_time": "2026-12-21 04:33:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -67,7 +51,9 @@
         "7100834953": 25436
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-21 04:33:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-21 04:21:00+00:00",
@@ -79057,12 +79043,27 @@
       "balance_after": -64.5139,
       "entry_time": "2026-12-21 04:09:00+00:00",
       "resolved_time": "2026-12-21 04:30:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3652.84309,
+      "exit": 3660.46645,
+      "r": -1.0,
+      "pips": -76.23,
+      "pnl_usd": -7.6234,
+      "balance_after": -15.4962,
+      "entry_time": "2026-12-21 04:21:00+00:00",
+      "resolved_time": "2026-12-21 04:33:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-18 19:30:00+00:00",
   "BTCUSDT_po3": "2026-12-21 00:27:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": -7.872860000003481,
+    "Range Filter + Scalper Pro": -15.496220000003529,
     "Consolidation Breakout": 173.82368999999997,
     "AMD Po3": 101.18551817771184,
     "Order Block": -52.99119749999154,
