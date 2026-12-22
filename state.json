@@ -21,22 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-22 18:27:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "SELL",
-      "entry": 3596.75754,
-      "sl": 3602.04596,
-      "entry_time": "2026-12-22 16:18:00+00:00",
-      "message_ids": {
-        "6338570227": 25991
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-22 18:27:00+00:00"
+      "last_time": "2026-12-22 18:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -52,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-22 18:27:00+00:00"
+      "last_time": "2026-12-22 18:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -68,7 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-22 18:27:00+00:00"
+      "last_time": "2026-12-22 18:30:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-22 17:12:00+00:00",
@@ -80903,6 +80888,21 @@
       "balance_after": -102.6858,
       "entry_time": "2026-12-22 17:03:00+00:00",
       "resolved_time": "2026-12-22 17:48:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "ema",
+      "entry": 3596.75754,
+      "exit": 3591.10873,
+      "r": 1.767,
+      "pips": 93.45,
+      "pnl_usd": 9.3448,
+      "balance_after": -31.5651,
+      "entry_time": "2026-12-22 16:18:00+00:00",
+      "resolved_time": "2026-12-22 18:30:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-22 09:03:00+00:00",
@@ -80911,7 +80911,7 @@
     "Range Filter + Scalper Pro": -5.186920000003433,
     "Consolidation Breakout": 177.54827000000026,
     "AMD Po3": 111.93358552062904,
-    "Order Block": -40.90994499999198,
+    "Order Block": -31.565112499992154,
     "Range Filter Flip": -102.68583000000896
   },
   "BTCUSDT_order_block": "2026-12-22 15:36:00+00:00",
