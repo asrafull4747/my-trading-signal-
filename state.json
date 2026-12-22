@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 45542.0,
-      "sl": 45239.4,
-      "entry_time": "2026-12-22 15:36:00+00:00",
-      "message_ids": {
-        "6338570227": 25975,
-        "7100834953": 25976
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-22 16:09:00+00:00"
-    },
-    {
       "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-22 16:09:00+00:00"
+      "last_time": "2026-12-22 16:12:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -51,7 +35,9 @@
         "7100834953": 25988
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-22 16:12:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-22 13:57:00+00:00",
@@ -80826,12 +80812,27 @@
       "balance_after": -99.5488,
       "entry_time": "2026-12-22 15:36:00+00:00",
       "resolved_time": "2026-12-22 16:09:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 45542.0,
+      "exit": 45239.4,
+      "r": -1.0,
+      "pips": -302.6,
+      "pnl_usd": -3.026,
+      "balance_after": -5.1869,
+      "entry_time": "2026-12-22 15:36:00+00:00",
+      "resolved_time": "2026-12-22 16:12:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-22 09:03:00+00:00",
   "BTCUSDT_po3": "2026-12-22 15:06:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": -2.160920000003447,
+    "Range Filter + Scalper Pro": -5.186920000003433,
     "Consolidation Breakout": 177.54827000000026,
     "AMD Po3": 111.93358552062904,
     "Order Block": -40.90994499999198,
