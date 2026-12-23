@@ -21,23 +21,21 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-23 14:51:00+00:00"
+      "last_time": "2026-12-23 14:54:00+00:00"
     },
     {
       "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3590.36353,
-      "sl": 3575.25921,
-      "entry_time": "2026-12-23 14:42:00+00:00",
+      "action": "SELL",
+      "entry": 3581.43123,
+      "sl": 3589.762,
+      "entry_time": "2026-12-23 14:54:00+00:00",
       "message_ids": {
-        "6338570227": 26309,
-        "7100834953": 26310
+        "6338570227": 26313,
+        "7100834953": 26314
       },
       "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-23 14:51:00+00:00"
+      "mgmt": "reverse"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-23 11:27:00+00:00",
@@ -81817,6 +81815,21 @@
       "balance_after": -91.7912,
       "entry_time": "2026-12-23 14:18:00+00:00",
       "resolved_time": "2026-12-23 14:42:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "reverse",
+      "entry": 3590.36353,
+      "exit": 3581.43123,
+      "r": -0.5914,
+      "pips": -89.32,
+      "pnl_usd": -8.9323,
+      "balance_after": -100.7235,
+      "entry_time": "2026-12-23 14:42:00+00:00",
+      "resolved_time": "2026-12-23 14:54:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-23 13:33:00+00:00",
@@ -81826,10 +81839,10 @@
     "Consolidation Breakout": 175.1180500000007,
     "AMD Po3": 142.04185144731173,
     "Order Block": -21.165572499991935,
-    "Range Filter Flip": -91.79124000000903
+    "Range Filter Flip": -100.72354000000897
   },
   "BTCUSDT_order_block": "2026-12-23 13:15:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-23 13:18:00+00:00",
-  "XAU/USD_rf_flip": "2026-12-23 14:42:00+00:00",
+  "XAU/USD_rf_flip": "2026-12-23 14:54:00+00:00",
   "XAU/USD_order_block": "2026-12-23 04:36:00+00:00"
 }
