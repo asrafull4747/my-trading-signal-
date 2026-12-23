@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 3589.92499,
-      "sl": 3612.26248,
-      "entry_time": "2026-12-23 06:06:00+00:00",
-      "message_ids": {
-        "6338570227": 26179,
-        "7100834953": 26180
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-23 09:00:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "BUY",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-23 09:00:00+00:00"
+      "last_time": "2026-12-23 09:03:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-23 09:00:00+00:00"
+      "last_time": "2026-12-23 09:03:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,23 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-23 09:00:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Order Block",
-      "action": "SELL",
-      "entry": 47163.3,
-      "sl": 47294.2,
-      "entry_time": "2026-12-23 08:36:00+00:00",
-      "message_ids": {
-        "6338570227": 26195,
-        "7100834953": 26196
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-23 09:00:00+00:00"
+      "last_time": "2026-12-23 09:03:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -101,7 +69,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-23 09:00:00+00:00"
+      "last_time": "2026-12-23 09:03:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -113,6 +81,22 @@
       "message_ids": {
         "6338570227": 26199,
         "7100834953": 26200
+      },
+      "fixed_target": true,
+      "mgmt": null,
+      "stage": 0,
+      "last_time": "2026-12-23 09:03:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "entry": 3610.36755,
+      "sl": 3613.7517122913023,
+      "entry_time": "2026-12-23 09:03:00+00:00",
+      "message_ids": {
+        "6338570227": 26205,
+        "7100834953": 26206
       },
       "fixed_target": true,
       "mgmt": null
@@ -81505,16 +81489,46 @@
       "balance_after": -19.8566,
       "entry_time": "2026-12-23 07:15:00+00:00",
       "resolved_time": "2026-12-23 07:33:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 47163.3,
+      "exit": 47294.2,
+      "r": -1.0,
+      "pips": -130.9,
+      "pnl_usd": -1.309,
+      "balance_after": -21.1656,
+      "entry_time": "2026-12-23 08:36:00+00:00",
+      "resolved_time": "2026-12-23 09:03:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3589.92499,
+      "exit": 3612.26248,
+      "r": -1.0,
+      "pips": -223.37,
+      "pnl_usd": -22.3375,
+      "balance_after": -80.9827,
+      "entry_time": "2026-12-23 06:06:00+00:00",
+      "resolved_time": "2026-12-23 09:03:00+00:00"
     }
   ],
-  "XAU/USD_po3": "2026-12-23 09:00:00+00:00",
+  "XAU/USD_po3": "2026-12-23 09:03:00+00:00",
   "BTCUSDT_po3": "2026-12-23 08:21:00+00:00",
   "balances": {
     "Range Filter + Scalper Pro": 0.8315099999963023,
     "Consolidation Breakout": 175.1180500000007,
     "AMD Po3": 112.99152162783626,
-    "Order Block": -19.856572499991994,
-    "Range Filter Flip": -58.64525000000931
+    "Order Block": -21.165572499991935,
+    "Range Filter Flip": -80.9827400000092
   },
   "BTCUSDT_order_block": "2026-12-23 08:36:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-23 07:15:00+00:00",
