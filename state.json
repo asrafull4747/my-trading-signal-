@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 47126.4,
-      "sl": 47358.7,
-      "entry_time": "2026-12-23 13:18:00+00:00",
-      "message_ids": {
-        "6338570227": 26269,
-        "7100834953": 26270
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-23 14:36:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
       "strategy_label": "Range Filter + Scalper Pro",
       "action": "SELL",
       "entry": 46847.0,
@@ -37,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-23 14:36:00+00:00"
+      "last_time": "2026-12-23 14:39:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-23 14:36:00+00:00"
+      "last_time": "2026-12-23 14:39:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-23 11:27:00+00:00",
@@ -81803,6 +81787,21 @@
       "balance_after": -88.2515,
       "entry_time": "2026-12-23 14:09:00+00:00",
       "resolved_time": "2026-12-23 14:15:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "reverse",
+      "entry": 47126.4,
+      "exit": 46500.0,
+      "r": 2.6965,
+      "pips": 626.4,
+      "pnl_usd": 6.264,
+      "balance_after": -81.9875,
+      "entry_time": "2026-12-23 13:18:00+00:00",
+      "resolved_time": "2026-12-23 14:39:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-23 13:33:00+00:00",
@@ -81812,7 +81811,7 @@
     "Consolidation Breakout": 175.1180500000007,
     "AMD Po3": 142.04185144731173,
     "Order Block": -21.165572499991935,
-    "Range Filter Flip": -88.25152000000915
+    "Range Filter Flip": -81.98752000000914
   },
   "BTCUSDT_order_block": "2026-12-23 13:15:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-23 13:18:00+00:00",
