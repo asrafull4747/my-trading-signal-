@@ -21,23 +21,21 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-23 06:03:00+00:00"
+      "last_time": "2026-12-23 06:06:00+00:00"
     },
     {
       "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3591.90638,
-      "sl": 3583.20195,
-      "entry_time": "2026-12-23 05:33:00+00:00",
+      "action": "SELL",
+      "entry": 3589.92499,
+      "sl": 3612.26248,
+      "entry_time": "2026-12-23 06:06:00+00:00",
       "message_ids": {
-        "6338570227": 26171,
-        "7100834953": 26172
+        "6338570227": 26179,
+        "7100834953": 26180
       },
       "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2026-12-23 06:03:00+00:00"
+      "mgmt": "reverse"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-23 03:27:00+00:00",
@@ -81382,6 +81380,21 @@
       "balance_after": -18.3336,
       "entry_time": "2026-12-23 05:06:00+00:00",
       "resolved_time": "2026-12-23 05:48:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "reverse",
+      "entry": 3591.90638,
+      "exit": 3589.92499,
+      "r": -0.2276,
+      "pips": -19.81,
+      "pnl_usd": -1.9814,
+      "balance_after": -54.4393,
+      "entry_time": "2026-12-23 05:33:00+00:00",
+      "resolved_time": "2026-12-23 06:06:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-23 00:27:00+00:00",
@@ -81391,10 +81404,10 @@
     "Consolidation Breakout": 175.1180500000007,
     "AMD Po3": 112.99152162783626,
     "Order Block": -18.333572499992037,
-    "Range Filter Flip": -52.457860000009404
+    "Range Filter Flip": -54.439250000009324
   },
   "BTCUSDT_order_block": "2026-12-23 05:24:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-23 03:24:00+00:00",
-  "XAU/USD_rf_flip": "2026-12-23 05:33:00+00:00",
+  "XAU/USD_rf_flip": "2026-12-23 06:06:00+00:00",
   "XAU/USD_order_block": "2026-12-23 04:36:00+00:00"
 }
