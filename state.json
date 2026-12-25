@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-25 23:09:00+00:00"
+      "last_time": "2026-12-25 23:12:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-25 23:09:00+00:00"
+      "last_time": "2026-12-25 23:12:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,21 +53,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-25 23:09:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 3640.06612,
-      "sl": 3640.25983,
-      "entry_time": "2026-12-25 23:09:00+00:00",
-      "message_ids": {
-        "6338570227": 27124,
-        "7100834953": 27125
-      },
-      "fixed_target": false,
-      "mgmt": "reverse"
+      "last_time": "2026-12-25 23:12:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-25 20:45:00+00:00",
@@ -84562,6 +84548,21 @@
       "balance_after": -108.9242,
       "entry_time": "2026-12-25 22:06:00+00:00",
       "resolved_time": "2026-12-25 23:09:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3640.06612,
+      "exit": 3640.25983,
+      "r": -1.0,
+      "pips": -1.94,
+      "pnl_usd": -0.1937,
+      "balance_after": -109.1179,
+      "entry_time": "2026-12-25 23:09:00+00:00",
+      "resolved_time": "2026-12-25 23:12:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-24 17:51:00+00:00",
@@ -84571,7 +84572,7 @@
     "Consolidation Breakout": 165.76915000000074,
     "AMD Po3": 148.50784325389102,
     "Order Block": -24.354829999993388,
-    "Range Filter Flip": -108.92416000000921
+    "Range Filter Flip": -109.11787000000922
   },
   "BTCUSDT_order_block": "2026-12-25 21:36:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-25 23:00:00+00:00",
