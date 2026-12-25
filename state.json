@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-25 06:21:00+00:00"
+      "last_time": "2026-12-25 06:24:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 1,
-      "last_time": "2026-12-25 06:21:00+00:00"
+      "last_time": "2026-12-25 06:24:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +53,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 2,
-      "last_time": "2026-12-25 06:21:00+00:00"
+      "last_time": "2026-12-25 06:24:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,12 +69,40 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-25 06:21:00+00:00"
+      "last_time": "2026-12-25 06:24:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Consolidation Breakout",
+      "action": "BUY",
+      "entry": 3639.92291,
+      "sl": 3639.53996,
+      "entry_time": "2026-12-25 06:24:00+00:00",
+      "message_ids": {
+        "6338570227": 26815,
+        "7100834953": 26816
+      },
+      "fixed_target": true,
+      "mgmt": null
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "entry": 3639.92291,
+      "sl": 3639.53996,
+      "entry_time": "2026-12-25 06:24:00+00:00",
+      "message_ids": {
+        "6338570227": 26817,
+        "7100834953": 26818
+      },
+      "fixed_target": false,
+      "mgmt": null
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-25 00:09:00+00:00",
   "BTCUSDT_rf_scalper": "2026-12-25 04:24:00+00:00",
-  "XAU/USD_consol": "2026-12-24 23:30:00+00:00",
+  "XAU/USD_consol": "2026-12-25 06:24:00+00:00",
   "BTCUSDT_consol": "2026-12-24 02:00:00+00:00",
   "last_daily_report": "2026-12-25",
   "last_weekly_report": "2026-W51",
@@ -83468,5 +83496,5 @@
   "BTCUSDT_order_block": "2026-12-25 05:03:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-25 05:06:00+00:00",
   "XAU/USD_rf_flip": "2026-12-24 18:30:00+00:00",
-  "XAU/USD_order_block": "2026-12-24 23:06:00+00:00"
+  "XAU/USD_order_block": "2026-12-25 06:24:00+00:00"
 }
