@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-25 21:27:00+00:00"
+      "last_time": "2026-12-25 21:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-25 21:27:00+00:00"
+      "last_time": "2026-12-25 21:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,21 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-25 21:27:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Consolidation Breakout",
-      "action": "BUY",
-      "entry": 3640.03607,
-      "sl": 3639.66299,
-      "entry_time": "2026-12-25 21:27:00+00:00",
-      "message_ids": {
-        "6338570227": 27080,
-        "7100834953": 27081
-      },
-      "fixed_target": true,
-      "mgmt": null
+      "last_time": "2026-12-25 21:30:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-25 20:45:00+00:00",
@@ -84397,13 +84383,28 @@
       "balance_after": 148.5078,
       "entry_time": "2026-12-25 17:57:00+00:00",
       "resolved_time": "2026-12-25 21:27:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Consolidation Breakout",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3640.03607,
+      "exit": 3639.66299,
+      "r": -1.0,
+      "pips": -3.73,
+      "pnl_usd": -0.3731,
+      "balance_after": 165.7692,
+      "entry_time": "2026-12-25 21:27:00+00:00",
+      "resolved_time": "2026-12-25 21:30:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-24 17:51:00+00:00",
   "BTCUSDT_po3": "2026-12-25 17:57:00+00:00",
   "balances": {
     "Range Filter + Scalper Pro": -4.981230000004603,
-    "Consolidation Breakout": 166.14223000000104,
+    "Consolidation Breakout": 165.76915000000074,
     "AMD Po3": 148.50784325389102,
     "Order Block": -20.205079999992947,
     "Range Filter Flip": -101.85524000000915
