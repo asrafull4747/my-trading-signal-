@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-27 09:12:00+00:00"
+      "last_time": "2026-12-27 09:15:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-27 09:12:00+00:00"
+      "last_time": "2026-12-27 09:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-27 09:12:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 49620.2,
-      "sl": 49487.3,
-      "entry_time": "2026-12-27 08:12:00+00:00",
-      "message_ids": {
-        "6338570227": 27399,
-        "7100834953": 27400
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-27 09:12:00+00:00"
+      "last_time": "2026-12-27 09:15:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -83,7 +67,9 @@
         "7100834953": 27404
       },
       "fixed_target": false,
-      "mgmt": null
+      "mgmt": null,
+      "stage": 0,
+      "last_time": "2026-12-27 09:15:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-25 20:45:00+00:00",
@@ -85463,12 +85449,27 @@
       "balance_after": -26.4928,
       "entry_time": "2026-12-27 07:21:00+00:00",
       "resolved_time": "2026-12-27 07:30:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 49620.2,
+      "exit": 49885.999999999985,
+      "r": 2.0,
+      "pips": 265.8,
+      "pnl_usd": 2.658,
+      "balance_after": -6.1182,
+      "entry_time": "2026-12-27 08:12:00+00:00",
+      "resolved_time": "2026-12-27 09:15:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-24 17:51:00+00:00",
   "BTCUSDT_po3": "2026-12-27 03:21:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": -8.77623000000453,
+    "Range Filter + Scalper Pro": -6.118230000004646,
     "Consolidation Breakout": 155.30864000000065,
     "AMD Po3": 151.74485220901434,
     "Order Block": -26.492829999993397,
