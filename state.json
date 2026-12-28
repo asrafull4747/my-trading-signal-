@@ -21,23 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-28 14:33:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 3595.35972,
-      "sl": 3585.77166,
-      "entry_time": "2026-12-28 14:03:00+00:00",
-      "message_ids": {
-        "6338570227": 27838,
-        "7100834953": 27839
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-28 14:33:00+00:00"
+      "last_time": "2026-12-28 14:36:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-28 14:33:00+00:00"
+      "last_time": "2026-12-28 14:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-28 14:03:00+00:00",
@@ -86933,12 +86917,27 @@
       "balance_after": -106.4404,
       "entry_time": "2026-12-28 14:03:00+00:00",
       "resolved_time": "2026-12-28 14:30:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3595.35972,
+      "exit": 3585.77166,
+      "r": -1.0,
+      "pips": -95.88,
+      "pnl_usd": -9.5881,
+      "balance_after": -44.8141,
+      "entry_time": "2026-12-28 14:03:00+00:00",
+      "resolved_time": "2026-12-28 14:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-28 09:36:00+00:00",
   "BTCUSDT_po3": "2026-12-28 05:36:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": -35.2260400000045,
+    "Range Filter + Scalper Pro": -44.814100000004544,
     "Consolidation Breakout": 157.68511999999993,
     "AMD Po3": 161.15192089616605,
     "Order Block": -8.945914999993551,
