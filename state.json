@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3590.73618,
-      "sl": 3586.80057,
-      "entry_time": "2026-12-28 19:06:00+00:00",
-      "message_ids": {
-        "6338570227": 27912,
-        "7100834953": 27913
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-29 00:24:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
       "action": "BUY",
       "entry": 3592.7566,
@@ -37,23 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-29 00:24:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3599.21936,
-      "sl": 3596.47545,
-      "entry_time": "2026-12-28 23:24:00+00:00",
-      "message_ids": {
-        "6338570227": 27980,
-        "7100834953": 27981
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-29 00:24:00+00:00"
+      "last_time": "2026-12-29 00:27:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-29 00:24:00+00:00"
+      "last_time": "2026-12-29 00:27:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-28 17:36:00+00:00",
@@ -87369,6 +87337,36 @@
       "balance_after": -130.3327,
       "entry_time": "2026-12-28 22:39:00+00:00",
       "resolved_time": "2026-12-28 23:00:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "ema",
+      "entry": 3590.73618,
+      "exit": 3599.87627,
+      "r": 2.0806,
+      "pips": 81.88,
+      "pnl_usd": 8.1884,
+      "balance_after": -8.4838,
+      "entry_time": "2026-12-28 19:06:00+00:00",
+      "resolved_time": "2026-12-29 00:27:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "win",
+      "reason": "be_remainder",
+      "entry": 3599.21936,
+      "exit": 3599.21936,
+      "r": 1.5,
+      "pips": 41.16,
+      "pnl_usd": 4.1159,
+      "balance_after": -4.3679,
+      "entry_time": "2026-12-28 23:24:00+00:00",
+      "resolved_time": "2026-12-29 00:27:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-28 19:21:00+00:00",
@@ -87377,7 +87375,7 @@
     "Range Filter + Scalper Pro": -63.553350000004336,
     "Consolidation Breakout": 157.68511999999993,
     "AMD Po3": 160.50759007210917,
-    "Order Block": -16.672194999993774,
+    "Order Block": -4.367892499993484,
     "Range Filter Flip": -130.33268000000902
   },
   "BTCUSDT_order_block": "2026-12-28 22:48:00+00:00",
