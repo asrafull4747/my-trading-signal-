@@ -9,22 +9,6 @@
   "pending_trades": [
     {
       "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "SELL",
-      "entry": 3614.34719,
-      "sl": 3619.09763,
-      "entry_time": "2026-12-29 08:57:00+00:00",
-      "message_ids": {
-        "6338570227": 28140,
-        "7100834953": 28141
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 2,
-      "last_time": "2026-12-29 13:03:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
       "strategy_label": "Range Filter Flip",
       "action": "BUY",
       "entry": 3596.48063,
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-29 13:03:00+00:00"
+      "last_time": "2026-12-29 13:06:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-29 13:03:00+00:00"
+      "last_time": "2026-12-29 13:06:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-29 06:42:00+00:00",
@@ -87968,6 +87952,21 @@
       "balance_after": -188.1645,
       "entry_time": "2026-12-29 12:00:00+00:00",
       "resolved_time": "2026-12-29 12:30:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "ema",
+      "entry": 3614.34719,
+      "exit": 3591.72928,
+      "r": 2.6903,
+      "pips": 127.8,
+      "pnl_usd": 12.7801,
+      "balance_after": -3.5431,
+      "entry_time": "2026-12-29 08:57:00+00:00",
+      "resolved_time": "2026-12-29 13:06:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-29 11:57:00+00:00",
@@ -87976,7 +87975,7 @@
     "Range Filter + Scalper Pro": -75.54066000000432,
     "Consolidation Breakout": 155.1921499999998,
     "AMD Po3": 157.14864200179605,
-    "Order Block": -16.323202499993783,
+    "Order Block": -3.543064999993419,
     "Range Filter Flip": -188.16450000000873
   },
   "BTCUSDT_order_block": "2026-12-29 10:09:00+00:00",
