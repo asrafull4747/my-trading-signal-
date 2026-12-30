@@ -8,22 +8,6 @@
   "last_update_id": 216745240,
   "pending_trades": [
     {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "BUY",
-      "entry": 3551.67332,
-      "sl": 3541.95445,
-      "entry_time": "2026-12-30 14:51:00+00:00",
-      "message_ids": {
-        "6338570227": 28570,
-        "7100834953": 28571
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-30 15:33:00+00:00"
-    },
-    {
       "symbol": "BTCUSDT",
       "strategy_label": "Range Filter Flip",
       "action": "SELL",
@@ -37,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-30 15:33:00+00:00"
+      "last_time": "2026-12-30 15:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -51,7 +35,9 @@
         "7100834953": 28590
       },
       "fixed_target": true,
-      "mgmt": null
+      "mgmt": null,
+      "stage": 0,
+      "last_time": "2026-12-30 15:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-30 14:51:00+00:00",
@@ -89301,12 +89287,27 @@
       "balance_after": -167.7373,
       "entry_time": "2026-12-30 15:15:00+00:00",
       "resolved_time": "2026-12-30 15:21:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3551.67332,
+      "exit": 3541.95445,
+      "r": -1.0,
+      "pips": -97.19,
+      "pnl_usd": -9.7189,
+      "balance_after": -64.3121,
+      "entry_time": "2026-12-30 14:51:00+00:00",
+      "resolved_time": "2026-12-30 15:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-29 23:51:00+00:00",
   "BTCUSDT_po3": "2026-12-30 13:06:00+00:00",
   "balances": {
-    "Range Filter + Scalper Pro": -54.593270000004914,
+    "Range Filter + Scalper Pro": -64.3121400000046,
     "Consolidation Breakout": 151.00359000000023,
     "AMD Po3": 157.83631540321375,
     "Order Block": -17.855292499992984,
