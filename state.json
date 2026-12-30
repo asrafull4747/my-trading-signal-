@@ -21,7 +21,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-30 08:54:00+00:00"
+      "last_time": "2026-12-30 08:57:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-30 08:54:00+00:00"
+      "last_time": "2026-12-30 08:57:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-30 08:54:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 48671.1,
-      "sl": 48750.76596735622,
-      "entry_time": "2026-12-30 08:42:00+00:00",
-      "message_ids": {
-        "6338570227": 28467,
-        "7100834953": 28468
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2026-12-30 08:54:00+00:00"
+      "last_time": "2026-12-30 08:57:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-30 06:03:00+00:00",
@@ -88899,6 +88883,21 @@
       "balance_after": -221.9338,
       "entry_time": "2026-12-30 06:33:00+00:00",
       "resolved_time": "2026-12-30 08:24:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 48671.1,
+      "exit": 48750.76596735622,
+      "r": -1.0,
+      "pips": -79.67,
+      "pnl_usd": -0.7967,
+      "balance_after": 155.3278,
+      "entry_time": "2026-12-30 08:42:00+00:00",
+      "resolved_time": "2026-12-30 08:57:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-29 23:51:00+00:00",
@@ -88906,7 +88905,7 @@
   "balances": {
     "Range Filter + Scalper Pro": -80.0170700000042,
     "Consolidation Breakout": 152.66800999999984,
-    "AMD Po3": 156.12445799344184,
+    "AMD Po3": 155.3277983198796,
     "Order Block": -14.67272749999371,
     "Range Filter Flip": -221.93376000000887
   },
