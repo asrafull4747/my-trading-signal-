@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-31 05:27:00+00:00"
+      "last_time": "2026-12-31 05:30:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,23 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-31 05:27:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "AMD Po3",
-      "action": "SELL",
-      "entry": 51295.4,
-      "sl": 51404.692417363105,
-      "entry_time": "2026-12-31 04:54:00+00:00",
-      "message_ids": {
-        "6338570227": 28776,
-        "7100834953": 28777
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-31 05:27:00+00:00"
+      "last_time": "2026-12-31 05:30:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -67,7 +51,9 @@
         "7100834953": 28791
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-31 05:30:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-31 04:48:00+00:00",
@@ -89947,6 +89933,21 @@
       "balance_after": -121.3383,
       "entry_time": "2026-12-31 04:03:00+00:00",
       "resolved_time": "2026-12-31 05:27:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "AMD Po3",
+      "action": "SELL",
+      "outcome": "win",
+      "reason": "target",
+      "entry": 51295.4,
+      "exit": 51076.815165273794,
+      "r": 2.0,
+      "pips": 218.58,
+      "pnl_usd": 2.1858,
+      "balance_after": 159.278,
+      "entry_time": "2026-12-31 04:54:00+00:00",
+      "resolved_time": "2026-12-31 05:30:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 05:12:00+00:00",
@@ -89954,7 +89955,7 @@
   "balances": {
     "Range Filter + Scalper Pro": -121.33833000000381,
     "Consolidation Breakout": 149.75859000000023,
-    "AMD Po3": 157.092188683663,
+    "AMD Po3": 159.27803703092508,
     "Order Block": -6.916232499993265,
     "Range Filter Flip": -130.4778500000096
   },
