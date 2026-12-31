@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-31 14:42:00+00:00"
+      "last_time": "2026-12-31 14:45:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-31 14:42:00+00:00"
+      "last_time": "2026-12-31 14:45:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,21 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-31 14:42:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter Flip",
-      "action": "SELL",
-      "entry": 50888.8,
-      "sl": 50977.5,
-      "entry_time": "2026-12-31 14:42:00+00:00",
-      "message_ids": {
-        "6338570227": 28920,
-        "7100834953": 28921
-      },
-      "fixed_target": false,
-      "mgmt": "reverse"
+      "last_time": "2026-12-31 14:45:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-31 12:48:00+00:00",
@@ -90397,6 +90383,21 @@
       "balance_after": -175.7232,
       "entry_time": "2026-12-31 14:30:00+00:00",
       "resolved_time": "2026-12-31 14:42:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 50888.8,
+      "exit": 50977.5,
+      "r": -1.0,
+      "pips": -88.7,
+      "pnl_usd": -0.887,
+      "balance_after": -176.6102,
+      "entry_time": "2026-12-31 14:42:00+00:00",
+      "resolved_time": "2026-12-31 14:45:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 13:06:00+00:00",
@@ -90406,7 +90407,7 @@
     "Consolidation Breakout": 149.75859000000023,
     "AMD Po3": 167.3677193019682,
     "Order Block": -19.189072499993046,
-    "Range Filter Flip": -175.72319000000988
+    "Range Filter Flip": -176.61019000000985
   },
   "BTCUSDT_order_block": "2026-12-31 14:30:00+00:00",
   "BTCUSDT_rf_flip": "2026-12-31 14:42:00+00:00",
