@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-31 11:33:00+00:00"
+      "last_time": "2026-12-31 11:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,23 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2026-12-31 11:33:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter + Scalper Pro",
-      "action": "SELL",
-      "entry": 3562.12534,
-      "sl": 3574.48042,
-      "entry_time": "2026-12-31 10:06:00+00:00",
-      "message_ids": {
-        "6338570227": 28834,
-        "7100834953": 28835
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2026-12-31 11:33:00+00:00"
+      "last_time": "2026-12-31 11:36:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -69,7 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2026-12-31 11:33:00+00:00"
+      "last_time": "2026-12-31 11:36:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -83,7 +67,9 @@
         "7100834953": 28851
       },
       "fixed_target": false,
-      "mgmt": "reverse"
+      "mgmt": "reverse",
+      "stage": 0,
+      "last_time": "2026-12-31 11:36:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2026-12-31 10:06:00+00:00",
@@ -90173,6 +90159,21 @@
       "balance_after": -154.0897,
       "entry_time": "2026-12-31 10:06:00+00:00",
       "resolved_time": "2026-12-31 11:33:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter + Scalper Pro",
+      "action": "SELL",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3562.12534,
+      "exit": 3562.12534,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": -123.4663,
+      "entry_time": "2026-12-31 10:06:00+00:00",
+      "resolved_time": "2026-12-31 11:36:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 05:12:00+00:00",
