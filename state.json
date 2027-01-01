@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-01 17:57:00+00:00"
+      "last_time": "2027-01-01 18:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-01 17:57:00+00:00"
+      "last_time": "2027-01-01 18:00:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,39 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2027-01-01 17:57:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Consolidation Breakout",
-      "action": "BUY",
-      "entry": 3576.62909,
-      "sl": 3575.84623,
-      "entry_time": "2027-01-01 17:54:00+00:00",
-      "message_ids": {
-        "6338570227": 29244,
-        "7100834953": 29245
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2027-01-01 17:57:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Order Block",
-      "action": "BUY",
-      "entry": 3576.62909,
-      "sl": 3575.87801,
-      "entry_time": "2027-01-01 17:54:00+00:00",
-      "message_ids": {
-        "6338570227": 29246,
-        "7100834953": 29247
-      },
-      "fixed_target": false,
-      "mgmt": null,
-      "stage": 1,
-      "last_time": "2027-01-01 17:57:00+00:00"
+      "last_time": "2027-01-01 18:00:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2027-01-01 12:33:00+00:00",
@@ -91450,6 +91418,36 @@
       "balance_after": -217.4901,
       "entry_time": "2027-01-01 14:00:00+00:00",
       "resolved_time": "2027-01-01 17:54:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Consolidation Breakout",
+      "action": "BUY",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3576.62909,
+      "exit": 3576.62909,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": 143.2467,
+      "entry_time": "2027-01-01 17:54:00+00:00",
+      "resolved_time": "2027-01-01 18:00:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Order Block",
+      "action": "BUY",
+      "outcome": "breakeven",
+      "reason": "breakeven",
+      "entry": 3576.62909,
+      "exit": 3576.62909,
+      "r": 0.0,
+      "pips": 0.0,
+      "pnl_usd": 0.0,
+      "balance_after": -33.5922,
+      "entry_time": "2027-01-01 17:54:00+00:00",
+      "resolved_time": "2027-01-01 18:00:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 19:51:00+00:00",
