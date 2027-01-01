@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-01 18:06:00+00:00"
+      "last_time": "2027-01-01 18:09:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-01 18:06:00+00:00"
+      "last_time": "2027-01-01 18:09:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,21 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2027-01-01 18:06:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 3576.9509,
-      "sl": 3575.84002,
-      "entry_time": "2027-01-01 18:06:00+00:00",
-      "message_ids": {
-        "6338570227": 29256,
-        "7100834953": 29257
-      },
-      "fixed_target": false,
-      "mgmt": "reverse"
+      "last_time": "2027-01-01 18:09:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2027-01-01 12:33:00+00:00",
@@ -91462,6 +91448,21 @@
       "balance_after": -33.5922,
       "entry_time": "2027-01-01 17:54:00+00:00",
       "resolved_time": "2027-01-01 18:00:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3576.9509,
+      "exit": 3575.84002,
+      "r": -1.0,
+      "pips": -11.11,
+      "pnl_usd": -1.1109,
+      "balance_after": -218.6009,
+      "entry_time": "2027-01-01 18:06:00+00:00",
+      "resolved_time": "2027-01-01 18:09:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 19:51:00+00:00",
@@ -91471,7 +91472,7 @@
     "Consolidation Breakout": 143.24667000000068,
     "AMD Po3": 170.81704197512983,
     "Order Block": -33.59223749999286,
-    "Range Filter Flip": -217.4900500000098
+    "Range Filter Flip": -218.60093000000953
   },
   "BTCUSDT_order_block": "2027-01-01 17:03:00+00:00",
   "BTCUSDT_rf_flip": "2027-01-01 17:51:00+00:00",
