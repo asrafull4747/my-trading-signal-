@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-02 07:48:00+00:00"
+      "last_time": "2027-01-02 07:51:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -37,7 +37,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-02 07:48:00+00:00"
+      "last_time": "2027-01-02 07:51:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2027-01-02 07:48:00+00:00"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "strategy_label": "Range Filter Flip",
-      "action": "BUY",
-      "entry": 46973.7,
-      "sl": 46664.3,
-      "entry_time": "2027-01-02 06:09:00+00:00",
-      "message_ids": {
-        "6338570227": 29463,
-        "7100834953": 29464
-      },
-      "fixed_target": false,
-      "mgmt": "reverse",
-      "stage": 0,
-      "last_time": "2027-01-02 07:48:00+00:00"
+      "last_time": "2027-01-02 07:51:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2027-01-02 04:09:00+00:00",
@@ -92184,6 +92168,21 @@
       "balance_after": -14.116,
       "entry_time": "2027-01-02 04:45:00+00:00",
       "resolved_time": "2027-01-02 07:45:00+00:00"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "strategy_label": "Range Filter Flip",
+      "action": "BUY",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 46973.7,
+      "exit": 46664.3,
+      "r": -1.0,
+      "pips": -309.4,
+      "pnl_usd": -3.094,
+      "balance_after": -219.5727,
+      "entry_time": "2027-01-02 06:09:00+00:00",
+      "resolved_time": "2027-01-02 07:51:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 19:51:00+00:00",
@@ -92193,7 +92192,7 @@
     "Consolidation Breakout": 144.67738000000114,
     "AMD Po3": 170.01893868924293,
     "Order Block": -14.115987499992587,
-    "Range Filter Flip": -216.47867000001006
+    "Range Filter Flip": -219.57267000001
   },
   "BTCUSDT_order_block": "2027-01-02 04:36:00+00:00",
   "BTCUSDT_rf_flip": "2027-01-02 06:09:00+00:00",
