@@ -21,7 +21,7 @@
       "fixed_target": true,
       "mgmt": null,
       "stage": 0,
-      "last_time": "2027-01-02 01:45:00+00:00"
+      "last_time": "2027-01-02 01:48:00+00:00"
     },
     {
       "symbol": "XAU/USD",
@@ -37,7 +37,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2027-01-02 01:45:00+00:00"
+      "last_time": "2027-01-02 01:48:00+00:00"
     },
     {
       "symbol": "BTCUSDT",
@@ -53,23 +53,7 @@
       "fixed_target": false,
       "mgmt": "reverse",
       "stage": 0,
-      "last_time": "2027-01-02 01:45:00+00:00"
-    },
-    {
-      "symbol": "XAU/USD",
-      "strategy_label": "Consolidation Breakout",
-      "action": "SELL",
-      "entry": 3575.57026,
-      "sl": 3576.05133,
-      "entry_time": "2027-01-02 01:27:00+00:00",
-      "message_ids": {
-        "6338570227": 29384,
-        "7100834953": 29385
-      },
-      "fixed_target": true,
-      "mgmt": null,
-      "stage": 0,
-      "last_time": "2027-01-02 01:45:00+00:00"
+      "last_time": "2027-01-02 01:48:00+00:00"
     }
   ],
   "XAU/USD_rf_scalper": "2027-01-01 23:03:00+00:00",
@@ -91869,13 +91853,28 @@
       "balance_after": -11.9358,
       "entry_time": "2027-01-02 01:27:00+00:00",
       "resolved_time": "2027-01-02 01:45:00+00:00"
+    },
+    {
+      "symbol": "XAU/USD",
+      "strategy_label": "Consolidation Breakout",
+      "action": "SELL",
+      "outcome": "loss",
+      "reason": "sl",
+      "entry": 3575.57026,
+      "exit": 3576.05133,
+      "r": -1.0,
+      "pips": -4.81,
+      "pnl_usd": -0.4811,
+      "balance_after": 146.2451,
+      "entry_time": "2027-01-02 01:27:00+00:00",
+      "resolved_time": "2027-01-02 01:48:00+00:00"
     }
   ],
   "XAU/USD_po3": "2026-12-31 19:51:00+00:00",
   "BTCUSDT_po3": "2027-01-01 19:15:00+00:00",
   "balances": {
     "Range Filter + Scalper Pro": -132.03598000000395,
-    "Consolidation Breakout": 146.7261400000008,
+    "Consolidation Breakout": 146.245070000001,
     "AMD Po3": 170.81704197512983,
     "Order Block": -11.935767499992942,
     "Range Filter Flip": -215.42470000000995
